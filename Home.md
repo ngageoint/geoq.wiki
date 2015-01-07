@@ -1,0 +1,30 @@
+Welcome to **GeoQ** - the open-source, geographic tasking platform powered by [Django][django]
+, [Python][python] and [PostgreSQL][postgresql].
+
+This wiki is the main source of documentation for **developers** working with (or contributing to) 
+the GeoQ project. If this is your first time hearing about GeoQ, we recommend starting with
+ the [GeoQ website][website].
+
+## Quick navigation
+
+| About GeoQ             | Project & Community              | Setup Guide          | Technical 
+Documentation                  |
+|----------------------------|---------------------------------|-------------------------------|---
+------------------------|
+| [[/images/help.png]] | [[/images/users.png]] | [[/images/tools.png]] | [[/images/database.png]] |
+| [[About GeoQ|GeoQ-overview]] | [[Project & Community|GeoQ-project-and-community]]    
+   | [[Setup Guide|Setting-up-GeoQ]] | [[Technical Documentation|GeoQ-technical-documentati
+on]]|
+| Introducing GeoQ - why we built it and what it does | About the open-source project, our comm
+unity and how to contribute | A step-by-step guide to running GeoQ | Detailed technical documen
+tation on GeoQ |
+
+## Questions or need help?
+
+Check out our [[Talk to us]] page for different ways of getting in touch.
+
+[website]: http://github.com/ngageoint/geoq
+[django]: http://www.djangoproject.com/
+[python]: http://www.python.org/
+[postgresql]: http://www.postgresql.org/
+
