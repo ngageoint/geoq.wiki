@@ -7,17 +7,11 @@ the GeoQ project. If this is your first time hearing about GeoQ, we recommend st
 
 ## Quick navigation
 
-| About GeoQ             | Project & Community              | Setup Guide          | Technical 
-Documentation                  |
-|----------------------------|---------------------------------|-------------------------------|---
-------------------------|
+| About GeoQ             | Project & Community              | Setup Guide          | Technical Documentation                  |
+|----------------------------|---------------------------------|-------------------------------|--- ------------------------|
 | [[/images/help.png]] | [[/images/users.png]] | [[/images/tools.png]] | [[/images/database.png]] |
-| [[About GeoQ|GeoQ-overview]] | [[Project & Community|GeoQ-project-and-community]]    
-   | [[Setup Guide|Setting-up-GeoQ]] | [[Technical Documentation|GeoQ-technical-documentati
-on]]|
-| Introducing GeoQ - why we built it and what it does | About the open-source project, our comm
-unity and how to contribute | A step-by-step guide to running GeoQ | Detailed technical documen
-tation on GeoQ |
+| [[About GeoQ|GeoQ-overview]] | [[Project & Community|GeoQ-project-and-community]]    | [[Setup Guide|Setting-up-GeoQ]] | [[Technical Documentation|GeoQ-technical-documentation]]|
+| Introducing GeoQ - why we built it and what it does | About the open-source project, our community and how to contribute | A step-by-step guide to running GeoQ | Detailed technical documentation on GeoQ |
 
 ## Questions or need help?
 
