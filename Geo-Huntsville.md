@@ -1,5 +1,3 @@
-## GEO Huntsville
-
 ### Introduction
 
 GEO Huntsville is one of three economic development and jobs initiatives sponsored by Mayor Tommy Battle. For detailed information, see the [GEO Huntsville Homepage][geohuntsville]
