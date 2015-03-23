@@ -6,7 +6,7 @@ As part of GEO Huntsville's rapid disaster response regional pilot program calle
 
 [geohuntsville]: https://geohuntsville.org
 
-GeoQ and GEOHuntsville
+### GeoQ and GEOHuntsville
 
 Who are we? GEOHuntsville, is a non-profit initiative of the City of Huntsville, Alabama with over 400 volunteers in the geospatial community working in close collaboration to advance the geospatial tradecraft, bring awareness to our geospatial capabilities and attract collaborative investments in geospatial technology. In 2014, the group initiated the Blueprint for Safety pilot project to increase multi-jurisdictional information sharing and shared situational awareness among agencies and across the response spectrum in order to improve rapid disaster response. Through the development phase of the pilot, a concept emerged to help us share lessons learned, code sets, and use case documentation through a multi-city collaboration. The concept is called Exemplar City. Exemplar City encourages municipalities faced with similar challenges to collaborate in a open innovation design environment. Our collective mission is to build safe, secure, and sustainable communities.
 
