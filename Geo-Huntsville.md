@@ -25,7 +25,7 @@ One of the primary strengths of GeoQ is its ability to quickly break down the wo
 We are part of an Open Innovation Community participating in open design --This open design is co-owned by its community.
 
 _**What will we do next..?**_
-Thanks in part to open source, GEOHuntsville is moving forward fast to promote and extend this co-creative environment by fully operationalizing Blueprint for Safety in our community. Everyday more data is populated and more workflows are coming online.
-Next, we will invite other municipalities facing these same challenges to join our collaborative forum of cities --to share use cases, lessons learned and yes, even code sets. To paraphrase Chris Anderson from his book Makers, “Open means we can collaborate regardless of geography...The Internet means we don’t have to rely on the person sitting in the next cubicle --we can find the best folks out there and tap into them...and now they can find us”. 
+Thanks in part to this open source initiative, GEOHuntsville is moving forward fast to promote and extend this co-creative environment by fully operationalizing Blueprint for Safety in our community. Everyday more data is populated and more workflows are coming online.
+Next, we will invite other municipalities facing these same challenges to join our collaborative forum of cities --to share use cases, lessons learned, and yes, even code sets. To paraphrase Chris Anderson from his book Makers, “Open means we can collaborate regardless of geography...The Internet means we don’t have to rely on the person sitting in the next cubicle --we can find the best folks out there and tap into them...and now they can find us”. 
 
 _--Together we can build safe, secure, and sustainable communities._
