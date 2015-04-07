@@ -28,4 +28,5 @@ Thanks in part to this open-source initiative, GEOHuntsville is quickly moving f
 **__--Together we can build safe, secure, and sustainable communities.__**
 
 See also: **5 Questions with America's new National Geospatial-Intelligence Agency Director**. [Click to read more](http://www.al.com/news/huntsville/index.ssf/2014/11/5_questions_with_americas_new.html)
-![](http://imgick.al.com/home/bama-media/width620/img/news_huntsville_impact/photo/16322405-mmmain.jpg)
+
+![click](http://imgick.al.com/home/bama-media/width620/img/news_huntsville_impact/photo/16322405-mmmain.jpg)
