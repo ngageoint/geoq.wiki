@@ -26,3 +26,6 @@ _**What will we do next..?**_
 Thanks in part to this open-source initiative, GEOHuntsville is quickly moving forward to promote and extend this co-creative environment by fully operationalizing Blueprint for Safety in our community. Every day, more data is populated, and more workflows go online. Our next goal is to invite other municipalities facing these same challenges to join our collaborative forum of cities in order to share cases, lessons learned, and, yes, even code sets. To paraphrase Chris Anderson from his book _Makers_: “Open means we can collaborate regardless of geography...the Internet means we don’t have to rely on the person sitting in the next cubicle --we can find the best folks out there and tap into them...and now they can find us.” 
 
 **__--Together we can build safe, secure, and sustainable communities.__**
+
+See also: **5 Questions with America's new National Geospatial-Intelligence Agency Director**. [Click to read more](http://www.al.com/news/huntsville/index.ssf/2014/11/5_questions_with_americas_new.html)
+![](http://imgick.al.com/home/bama-media/width620/img/news_huntsville_impact/photo/16322405-mmmain.jpg)
