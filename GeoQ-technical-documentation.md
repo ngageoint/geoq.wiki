@@ -1,5 +1,3 @@
-## GeoQ Technical Specifications
-
 GeoQ is an Open Source (MIT License) application developed by NGA and available on GitHub. The GeoQ platform can be accessed from any HTML5 device and promotes crowd sourcing, common workflow, common SOM (points, lines, polygons), real-time collaboration, easy access to non-traditional/evolving data sources/services/software, ABI and OBP. The code has been maximized for cloud operation and rapid integration of open standards data.
 
 ****Technical Information: 
