@@ -4,7 +4,7 @@ The GeoQ project was established to address a number of different areas. Some of
 * Disruptive
 * Blue Ocean
 * Efficiencies
-* Common work flow (IC, DoD, Disaster)
+* Common work flow (Local, State, Tribal, Federal, IC, DoD, Foreign Partners )
 * Overlap
 * Real-time viewing
 * Crowd sourcing
