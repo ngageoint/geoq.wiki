@@ -26,15 +26,17 @@ White House Fellows, FEMA, Huntsville, Civil Air Patrol, Universities, Industry,
 * No Licensing (HTML5) Web Browser based (desktop, laptop, mobile)
 * Automated topology deconfliction
 
-**Transformation:** Unclassified Agility & Rapid Prototyping "Concept Car" to drive changes in traditional engineering and acquisition. We can validate ideas in days/weeks.
-GitHub Auction
+**Transformation:** Unclassified Agility & Rapid Prototyping "Concept Car" to drive changes in traditional engineering and acquisition. 
+* We can validate ideas in days/weeks.
+* GitHub Auction
+* Following the TechFAR and CIO Playbook
 
 **Business Analytics:** real-time, continuous and self-service
 * Timeline
 * Project, job and work cell status
 * Static and dynamic reporting
 
-**Gamification: Engage Work Force and incentivize quality
+**Gamification:** Engage Work Force and incentivize quality
 * Promote quality and quantify tradecraft with points and badges
 * Supports Standardized Training (EdX)
 
