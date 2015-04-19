@@ -14,7 +14,7 @@ Launched April 4th 2014.
 **Participating and Partnering on the WWW:** 
 * White House Fellows, FEMA, Huntsville, Civil Air Patrol, Universities, Industry, Private Citizens and others.
 
-**Ideas:** To generate efficiencies and innovation in tradecraft, tools and techniques
+**Implemented Ideas:** To generate efficiencies and innovation in tradecraft, tools and techniques
 * # Common work flow (Local, State, Tribal, Federal, IC, DoD, Foreign Partners) - Projects, Jobs and Work cells - unassigned, assigned, in work, awaiting review, completed
 * # Crowd Sourcing
 * # Area vs. Image: eliminate imagery overlap
