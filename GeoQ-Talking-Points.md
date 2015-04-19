@@ -1,4 +1,4 @@
-# GeoQ on GitHub - What are we accomplishing so far?
+# [GeoQ](http://geo-q.com/geoq/) on GitHub - What are we accomplishing so far?
 Launched April 4th 2014. 
 
 **Transparency:** Engaging government, industry, academia and others through understanding, ideas and insight.
@@ -35,7 +35,7 @@ Launched April 4th 2014.
 * Project, job and work cell status
 * Static and dynamic reporting
 
-**Gamification:** Engage Work Force and incentivize quality
+[**Gamification:**](http://54.89.91.115/projects/) Engage Work Force and incentivize quality
 * Promote quality and quantify tradecraft with points and badges
 * Supports Standardized Training (EdX)
 
