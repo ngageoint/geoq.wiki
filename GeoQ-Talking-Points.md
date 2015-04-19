@@ -1,28 +1,47 @@
-The GeoQ project was established to address a number of different areas. Some of these include:
+# What are we accomplishing so far?
+GeoQ on GitHub was launched on April 4th 2014. 
 
-* Built with Cloud strategy and principles 
-* Disruptive
-* Blue Ocean
-* Efficiencies
-* Common work flow (Local, State, Tribal, Federal, IC, DoD, Foreign Partners )
-* Overlap
-* Real-time viewing
-* Crowd sourcing
-* Business Analytics
-* Gamification! Engage Work Force and incentivize quality and promote tradecraft
-* All open source
-* Innovation, Agility & Rapid Prototyping: https://playbook.cio.gov and TechFAR
-* "The Concept Car" lets us validate ideas in weeks
-* HTML 5
-* Be open and build trust!  Need to be on the WWW to do this
-* Engage industry through Understanding, Insight and Ideas
-* Efficiency! Analyze our metrics to constantly improve
-* Common Workflow,  Standardize Processes, Standard Training
-* Rapid integration of Open Source
-* Rapidly Leverage non traditional /evolving Data Sources/Services/Software
-* Expose dynamic content in Real-Time
-* Change the Geoint Collaboration Model
-* Available on Github
-* SOM, ABI, OBP
-* Transformational
-* Address Culture
+**Transparency:** Engaging government, industry, academia and others through understanding, ideas and insight.
+Four GitHub Repositories (top and bottom)
+* CNN video, White House brief, Forbes, Washington Post, World Bank, Open Street Map Summit, Podcasts, GEOINT Symposium 14, 15, GeoEnergy Summit, Trajectory, American Council for Technology Top 30 innovative tech in Gov. 2014 and more than 25 articles.
+* GeoQ is top 10 Government Repositories on GitHub
+* Recycling tax payer funded code
+* GeoQ Telecon
+* GitHub Map
+
+**Open Participation and Partnering:**
+White House Fellows, FEMA, Huntsville, Civil Air Patrol, Universities, Industry, Private Citizens and others.
+
+**Ideas:** To generate efficiencies and innovation in tradecraft, tools and techniques
+* Common work flow (Local, State, Tribal, Federal, IC, DoD, Foreign Partners) - Projects, Jobs and Work cells - unassigned, assigned, in work, awaiting review, completed
+* Crowd Sourcing
+* Area vs. Image: eliminate imagery overlap
+* Common and Structured Observations
+* Expose dynamic content in Real-Time to GeoQ Analysts, COPs and products
+* Rapidly integrate traditional and nontraditional/evolving data sources and services
+* Built for centralized or federated data discovery and dissemination
+* Easy and intuitive
+* Built for the cloud
+* Open data standards
+* No Licensing (HTML5) Web Browser based (desktop, laptop, mobile)
+* Automated topology deconfliction
+
+**Transformation:** Unclassified Agility & Rapid Prototyping "Concept Car" to drive changes in traditional engineering and acquisition. We can validate ideas in days/weeks.
+GitHub Auction
+
+**Business Analytics:** real-time, continuous and self-service
+Timeline
+Project, job and work cell status
+Static and dynamic reporting
+
+**Gamification:** Engage Work Force and incentivize quality
+Promote quality and quantify tradecraft with points and badges
+Supports Standardized Training (EdX)
+
+**Feedback:** Nonbiased testing and evaluation
+
+**Change the Geoint Collaboration Model** (fishing poles)
+Others take the lead
+Transcend legal and policy hurdles
+
+**What's Next?** Operational integration and mission, temporal analysis, Geo?, GeoSwarm, GeoGig and Open Source Stack, Harvester, ...
