@@ -3,7 +3,7 @@ GeoQ on GitHub was launched on April 4th 2014.
 
 **Transparency:** Engaging government, industry, academia and others through understanding, ideas and insight.
 Four GitHub Repositories (top and bottom)
-* [CNN Video](http://security.blogs.cnn.com/2013/05/22/satellite-agency-analyzes-twister-destruction-for-first-responders/ http://security.blogs.cnn.com/category/intelligence/nga/), [White House Briefing](https://www.youtube.com/watch?v=X8eiXjbhfOc#t=26m13s), Forbes, Washington Post, World Bank, Open Street Map Summit, Podcasts, GEOINT Symposium 14, 15, GeoEnergy Summit, Trajectory, American Council for Technology Top 30 innovative tech in Gov. 2014 and more than 25 articles.
+* [CNN Video](http://security.blogs.cnn.com/2013/05/22/satellite-agency-analyzes-twister-destruction-for-first-responders/ http://security.blogs.cnn.com/category/intelligence/nga/), [White House Briefing](https://www.youtube.com/watch?v=X8eiXjbhfOc#t=26m13s), [Forbes](http://www.forbes.com/sites/federicoguerrini/2014/12/29/the-white-house-strategy-to-improve-disaster-resilience-unlock-data-and-challenge-innovators-to-make-the-most-out-of-them/), [Washington Post](http://www.washingtonpost.com/business/on-it/white-house-hosts-forum-to-discuss-open-data-and-public-safety/2014/01/17/ec7616ba-7d46-11e3-93c1-0e888170b723_story.html), [World Bank](http://www.worldbank.org/en/events/2014/08/06/landconference2015#4), [Open Street Map Summit 2015](http://summit.hotosm.org/program/), Podcasts, GEOINT Symposium 14, 15, GeoEnergy Summit, Trajectory, [Top 30 Finalists for Igniting Innovation 2014](https://actiac.org/custom-links/10005/54950/62288) and more than 25 articles.
 * GeoQ is top 10 Government Repositories on GitHub
 * Recycling tax payer funded code
 * GeoQ Telecon
