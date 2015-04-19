@@ -39,7 +39,7 @@ Launched April 4th 2014.
 * Promote quality and quantify tradecraft with points and badges
 * Supports Standardized Training (EdX)
 
-**Feedback:** Nonbiased testing and evaluation
+**Feedback:** [Non Biased Testing and eveluation](https://github.com/ngageoint/geoq/issues)
 
 **Change the Geoint Collaboration Model** (fishing poles)
 * Others take the lead
