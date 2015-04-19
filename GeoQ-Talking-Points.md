@@ -1,16 +1,16 @@
-# What are we accomplishing so far?
-GeoQ on GitHub was launched on April 4th 2014. 
+# GeoQ on GitHub - What are we accomplishing so far?
+Launched April 4th 2014. 
 
 **Transparency:** Engaging government, industry, academia and others through understanding, ideas and insight.
-* Four GitHub Repositories (top and bottom)
-* [CNN Video](http://security.blogs.cnn.com/2013/05/22/satellite-agency-analyzes-twister-destruction-for-first-responders/ http://security.blogs.cnn.com/category/intelligence/nga/), [White House Briefing](https://www.youtube.com/watch?v=X8eiXjbhfOc#t=26m13s), [Forbes](http://www.forbes.com/sites/federicoguerrini/2014/12/29/the-white-house-strategy-to-improve-disaster-resilience-unlock-data-and-challenge-innovators-to-make-the-most-out-of-them/), [Washington Post](http://www.washingtonpost.com/business/on-it/white-house-hosts-forum-to-discuss-open-data-and-public-safety/2014/01/17/ec7616ba-7d46-11e3-93c1-0e888170b723_story.html), [World Bank](http://www.worldbank.org/en/events/2014/08/06/landconference2015#4), [Open Street Map Summit 2015](http://summit.hotosm.org/program/), Podcasts, GEOINT Symposium 14, 15, GeoEnergy Summit, Trajectory, [Top 30 Finalists for Igniting Innovation 2014](https://actiac.org/custom-links/10005/54950/62288) and more than [25 articles](http://geo-q.com/geoq/help)
+* [Four GitHub Repositories](https://github.com/ngageoint) (top and bottom)
+* [CNN Video](http://security.blogs.cnn.com/2013/05/22/satellite-agency-analyzes-twister-destruction-for-first-responders/ http://security.blogs.cnn.com/category/intelligence/nga/), [White House Briefing](https://www.youtube.com/watch?v=X8eiXjbhfOc#t=26m13s), [Forbes](http://www.forbes.com/sites/federicoguerrini/2014/12/29/the-white-house-strategy-to-improve-disaster-resilience-unlock-data-and-challenge-innovators-to-make-the-most-out-of-them/), [Washington Post](http://www.washingtonpost.com/business/on-it/white-house-hosts-forum-to-discuss-open-data-and-public-safety/2014/01/17/ec7616ba-7d46-11e3-93c1-0e888170b723_story.html), [World Bank](http://www.worldbank.org/en/events/2014/08/06/landconference2015#4), [Open Street Map Summit 2015](http://summit.hotosm.org/program/), Podcasts, GEOINT Symposium [2014](http://geointv.com/archive/geoint-2013-keynote-letitia-a-long/)_(40:40)_, 2015, [GeoEnergy Summit](https://twitter.com/joefrancica/status/532553242484670464), Trajectory, [Top 30 Finalists for Igniting Innovation 2014](https://actiac.org/custom-links/10005/54950/62288) and more than [25 other articles](http://geo-q.com/geoq/help)
 * [GeoQ is in the top 10 government repositories on GitHub](https://github.com/showcases/government)
 * Recycling tax payer funded code
 * GeoQ Telecon
 * [GeoQ GitHub Map](http://jrvis.com/red-dwarf/?user=ngageoint&repo=geoq)
 
-**Open Participation and Partnering:**
-White House Fellows, FEMA, Huntsville, Civil Air Patrol, Universities, Industry, Private Citizens and others.
+**Participating and Partnering on the WWW:** 
+* White House Fellows, FEMA, Huntsville, Civil Air Patrol, Universities, Industry, Private Citizens and others.
 
 **Ideas:** To generate efficiencies and innovation in tradecraft, tools and techniques
 * Common work flow (Local, State, Tribal, Federal, IC, DoD, Foreign Partners) - Projects, Jobs and Work cells - unassigned, assigned, in work, awaiting review, completed
@@ -28,8 +28,7 @@ White House Fellows, FEMA, Huntsville, Civil Air Patrol, Universities, Industry,
 
 **Transformation:** Unclassified Agility & Rapid Prototyping "Concept Car" to drive changes in traditional engineering and acquisition. 
 * We can validate ideas in days/weeks.
-* GitHub Auction
-* Following the TechFAR and CIO Playbook
+* Following the [TechFAR](https://github.com/WhiteHouse/playbook/blob/gh-pages/_includes/techfar-online.md) and [U.S. Digital Services Playbook](https://playbook.cio.gov/)
 
 **Business Analytics:** real-time, continuous and self-service
 * Timeline
@@ -46,4 +45,4 @@ White House Fellows, FEMA, Huntsville, Civil Air Patrol, Universities, Industry,
 * Others take the lead
 * Transcend legal and policy hurdles
 
-**What's Next?** Operational integration and mission, temporal analysis, Geo?, GeoSwarm, GeoGig and Open Source Stack, Harvester, ...
+**What's Next?** Operational integration and mission, temporal analysis, Geo?, GeoSwarm, GeoGig and Open Source Stack, GitHub Auction, Harvester, ...
