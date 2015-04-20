@@ -16,11 +16,11 @@ Launched April 4th 2014.
 **Implemented Ideas:** To generate efficiencies and innovation in tradecraft, tools, and techniques.
 * # Common work flow (Local, State, Tribal, Federal, IC, DoD, Foreign Partners) - Projects, Jobs and Work cells - unassigned, assigned, in work, awaiting review, completed
 * # Crowd Sourcing
-* # Area vs. Image: eliminate imagery overlap
+* # Area vs. Image: eliminate imagery overlap (begin to think outside the frame)
 * # Common and Structured Observations
 * # Expose dynamic content in real-time to GeoQ Analysts, COPs, and products
 * # Integrated QA/QC
-* Rapidly integrate traditional and nontraditional/evolving data sources and services
+* Rapidly integrate traditional and nontraditional/evolving data sources and services (data tsunami)
 * Built for centralized or federated data discovery and dissemination
 * [Easy and intuitive](http://geo-q.com/geoq/workcells/work/31043)
 * Built for the cloud
@@ -45,9 +45,9 @@ Launched April 4th 2014.
 **Feedback:** [Non-biased testing and evaluation](https://github.com/ngageoint/geoq/issues)
 
 **Change the Geoint Collaboration Model** (fishing poles)
-* Teaching others to take the lead and manage events
+* Teaching others to take the lead and manage events (federation of workload)
 * Transcend legal and policy hurdles
 
-**Consequence:** [Moore, Oklahoma](https://www.fema.gov/blog/2013-06-07/big-picture-role-mapping-assessing-disaster-damages) (Helicopter news footage, Real-time, East, West, Home collaboration, Assessment was >90% complete and accurate before first traditional image, clean topology, Gamification)
+**Consequence:** [Moore, Oklahoma](https://www.fema.gov/blog/2013-06-07/big-picture-role-mapping-assessing-disaster-damages) (Helicopter news footage, Real-time, East, West, Home collaboration, Assessment was >90% complete and accurate before first traditional image, clean topology, gamification)
 
 **What's Next?** Operational integration and mission, temporal analysis, Geo?, GeoSwarm, GeoGig and Open Source Stack, GitHub Auction, Harvester ...
