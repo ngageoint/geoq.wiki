@@ -45,7 +45,7 @@ Launched April 4th 2014.
 **Feedback:** [Non Biased Testing and evaluation](https://github.com/ngageoint/geoq/issues)
 
 **Change the Geoint Collaboration Model** (fishing poles)
-* Teaching others can take the lead and manage events
+* Teaching others to take the lead and manage events
 * Transcend legal and policy hurdles
 
 **What's Next?** Operational integration and mission, temporal analysis, Geo?, GeoSwarm, GeoGig and Open Source Stack, GitHub Auction, Harvester, ...
