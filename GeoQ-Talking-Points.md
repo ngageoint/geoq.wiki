@@ -35,9 +35,8 @@ Launched April 4th 2014.
 
 **Business Analytics:** Enabling real-time, continuous and self-service access to data.
 * [Timeline](http://geo-events.org/incidents/2/geo-huntsville-blueprint-for-safety-bfs-pilot/#)
-* Project, job and work cell status
-* Static and dynamic reporting
-* Real-time and after-action analysis of resources and response
+* [Project, job and work cell status](http://www.geo-q.com/geoq/jobs/90/)
+* [Dynamic and static reporting](http://www.geo-q.com/geoq/jobs/metrics/90) of resources and response
 
 [**Gamification:**](http://54.89.91.115/projects/) Engage the work force and incentivize quality
 * Promote quality and quantify tradecraft with [points and badges](https://raw.githubusercontent.com/wiki/ngageoint/geoq/images/Slide4.png)
