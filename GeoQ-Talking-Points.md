@@ -3,24 +3,24 @@
 # [GeoQ](http://geo-q.com/geoq/) on GitHub - What are we accomplishing so far?
 Launched April 4th 2014. 
 ***
-**Transparency:** Engaging government, industry, academia, and others through understanding, ideas, and insight.
+**Transparency:** Engaging all levels of government, industry, academia, and others through understanding, ideas, and insight.
 * [Four GitHub repositories](https://github.com/ngageoint) (top and bottom)
-* [CNN Video](http://security.blogs.cnn.com/2013/05/22/satellite-agency-analyzes-twister-destruction-for-first-responders/ http://security.blogs.cnn.com/category/intelligence/nga/), [White House Briefing](https://www.youtube.com/watch?v=X8eiXjbhfOc#t=26m13s), [Forbes](http://www.forbes.com/sites/federicoguerrini/2014/12/29/the-white-house-strategy-to-improve-disaster-resilience-unlock-data-and-challenge-innovators-to-make-the-most-out-of-them/), [Washington Post](http://www.washingtonpost.com/business/on-it/white-house-hosts-forum-to-discuss-open-data-and-public-safety/2014/01/17/ec7616ba-7d46-11e3-93c1-0e888170b723_story.html), [World Bank](http://www.worldbank.org/en/events/2014/08/06/landconference2015#4), [Open Street Map Summit 2015](http://summit.hotosm.org/program/), GEOINT Symposium [2014](http://geointv.com/archive/geoint-2013-keynote-letitia-a-long/) _(40:40)_, 2015, [GeoEnergy Summit](https://twitter.com/joefrancica/status/532553242484670464), [Top 30 Finalists for Igniting Innovation 2014](https://actiac.org/custom-links/10005/54950/62288) and [many other articles](http://geo-q.com/geoq/help)
+* [CNN Video](http://security.blogs.cnn.com/2013/05/22/satellite-agency-analyzes-twister-destruction-for-first-responders/ http://security.blogs.cnn.com/category/intelligence/nga/), [White House Briefing](https://www.youtube.com/watch?v=X8eiXjbhfOc#t=26m13s), [Forbes](http://www.forbes.com/sites/federicoguerrini/2014/12/29/the-white-house-strategy-to-improve-disaster-resilience-unlock-data-and-challenge-innovators-to-make-the-most-out-of-them/), [Washington Post](http://www.washingtonpost.com/business/on-it/white-house-hosts-forum-to-discuss-open-data-and-public-safety/2014/01/17/ec7616ba-7d46-11e3-93c1-0e888170b723_story.html), [World Bank](http://www.worldbank.org/en/events/2014/08/06/landconference2015#4), [Open Street Map Summit 2015](http://summit.hotosm.org/program/), GEOINT Symposium [2014](http://geointv.com/archive/geoint-2013-keynote-letitia-a-long/) _(40:40)_, 2015, [GeoEnergy Summit](https://twitter.com/joefrancica/status/532553242484670464), [Top 30 Finalists for Igniting Innovation 2014](https://actiac.org/custom-links/10005/54950/62288) and [many other articles](https://github.com/ngageoint/geoq/wiki/images/Slide1.png)
 * [GeoQ is in the top 10 government repositories on GitHub](https://github.com/showcases/government)
 * GeoQ Telecon
 * [GeoQ GitHub Map](http://jrvis.com/red-dwarf/?user=ngageoint&repo=geoq)
 
 **Participating and Partnering on the WWW:** 
-* White House Fellows, FEMA, Huntsville, Civil Air Patrol, universities, industry, private citizens, and others
+* White House Fellows, FEMA, Huntsville, Civil Air Patrol, [NPLI](http://npli.sph.harvard.edu/), universities, industry, private citizens, and others
 
 **Implemented Ideas:** To generate efficiencies and innovation in tradecraft, tools, and techniques.
-* # Common work flow (Local, State, Tribal, Federal, IC, DoD, Foreign Partners) - Projects, Jobs and Work cells - unassigned, assigned, in work, awaiting review, completed
-* # Crowd Sourcing
+* # [Common Work Flow](https://raw.githubusercontent.com/wiki/ngageoint/geoq/images/Slide7.png) (Local, State, Tribal, Federal, IC, DoD, Foreign Partners) - Projects, Jobs and Work cells - unassigned, assigned, in work, awaiting review, completed
+* # [Crowd Sourcing](https://raw.githubusercontent.com/wiki/ngageoint/geoq/images/Slide3.png)
 * # Area vs. Image: eliminate imagery overlap (begin to think outside the frame)
-* # Common and Structured Observations
-* # Expose dynamic content in real-time to GeoQ Analysts, COPs, and products
+* # [Common and Structured Observations](https://raw.githubusercontent.com/wiki/ngageoint/geoq/images/Slide4.png)
+* # Expose dynamic content in real-time to [GeoQ analysts](https://raw.githubusercontent.com/wiki/ngageoint/geoq/images/Slide5.png), [COPs](http://www.geo-events.org/incidents/12/2015-fis-world-alpine-ski-championships/#), and products
 * # Integrated QA/QC
-* Rapidly integrate traditional and nontraditional/evolving data sources and services (data tsunami)
+* Rapidly integrate traditional and nontraditional/evolving [data sources](https://raw.githubusercontent.com/wiki/ngageoint/geoq/images/Slide6.png) and services (data tsunami)
 * Built for centralized or federated data discovery and dissemination
 * [Easy and intuitive](http://geo-q.com/geoq/workcells/work/31043)
 * Built for the cloud
@@ -37,9 +37,10 @@ Launched April 4th 2014.
 * [Timeline](http://geo-events.org/incidents/2/geo-huntsville-blueprint-for-safety-bfs-pilot/#)
 * Project, job and work cell status
 * Static and dynamic reporting
+* Real-time and after-action analysis of resources and response
 
 [**Gamification:**](http://54.89.91.115/projects/) Engage the work force and incentivize quality
-* Promote quality and quantify tradecraft with points and badges
+* Promote quality and quantify tradecraft with [points and badges](https://raw.githubusercontent.com/wiki/ngageoint/geoq/images/Slide4.png)
 * Supports standardized web training (EdX)
 
 **Feedback:** [Non-biased testing and evaluation](https://github.com/ngageoint/geoq/issues)
