@@ -2,6 +2,8 @@ The GeoQ team works with the open source community to deliver GeoQ, a geographic
 
 Below are some examples of how GeoQ can aid communities during these emergency events:
 
+## [[ GEO Huntsville | Geo-Huntsville ]]
+
 ## Contributing
 
 To get involved, share your ideas, and collaborate with us, head to our [[Contributing]] home page.
