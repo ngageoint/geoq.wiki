@@ -3,49 +3,51 @@
 # [GeoQ](http://geo-q.com/geoq/) on GitHub - What are we accomplishing so far?
 Launched April 4th 2014. 
 ***
-**Transparency:** Engaging government, industry, academia and others through understanding, ideas and insight.
-* [Four GitHub Repositories](https://github.com/ngageoint) (top and bottom)
+**Transparency:** Engaging government, industry, academia, and others through understanding, ideas, and insight.
+* [Four GitHub repositories](https://github.com/ngageoint) (top and bottom)
 * [CNN Video](http://security.blogs.cnn.com/2013/05/22/satellite-agency-analyzes-twister-destruction-for-first-responders/ http://security.blogs.cnn.com/category/intelligence/nga/), [White House Briefing](https://www.youtube.com/watch?v=X8eiXjbhfOc#t=26m13s), [Forbes](http://www.forbes.com/sites/federicoguerrini/2014/12/29/the-white-house-strategy-to-improve-disaster-resilience-unlock-data-and-challenge-innovators-to-make-the-most-out-of-them/), [Washington Post](http://www.washingtonpost.com/business/on-it/white-house-hosts-forum-to-discuss-open-data-and-public-safety/2014/01/17/ec7616ba-7d46-11e3-93c1-0e888170b723_story.html), [World Bank](http://www.worldbank.org/en/events/2014/08/06/landconference2015#4), [Open Street Map Summit 2015](http://summit.hotosm.org/program/), GEOINT Symposium [2014](http://geointv.com/archive/geoint-2013-keynote-letitia-a-long/) _(40:40)_, 2015, [GeoEnergy Summit](https://twitter.com/joefrancica/status/532553242484670464), [Top 30 Finalists for Igniting Innovation 2014](https://actiac.org/custom-links/10005/54950/62288) and [many other articles](http://geo-q.com/geoq/help)
 * [GeoQ is in the top 10 government repositories on GitHub](https://github.com/showcases/government)
 * GeoQ Telecon
 * [GeoQ GitHub Map](http://jrvis.com/red-dwarf/?user=ngageoint&repo=geoq)
 
 **Participating and Partnering on the WWW:** 
-* White House Fellows, FEMA, Huntsville, Civil Air Patrol, Universities, Industry, Private Citizens and others.
+* White House Fellows, FEMA, Huntsville, Civil Air Patrol, universities, industry, private citizens, and others
 
-**Implemented Ideas:** To generate efficiencies and innovation in tradecraft, tools and techniques
+**Implemented Ideas:** To generate efficiencies and innovation in tradecraft, tools, and techniques.
 * # Common work flow (Local, State, Tribal, Federal, IC, DoD, Foreign Partners) - Projects, Jobs and Work cells - unassigned, assigned, in work, awaiting review, completed
 * # Crowd Sourcing
 * # Area vs. Image: eliminate imagery overlap
 * # Common and Structured Observations
-* # Expose dynamic content in real-time to GeoQ Analysts, COPs and products
+* # Expose dynamic content in real-time to GeoQ Analysts, COPs, and products
 * # Integrated QA/QC
 * Rapidly integrate traditional and nontraditional/evolving data sources and services
 * Built for centralized or federated data discovery and dissemination
-* [Easy and intuative](http://geo-q.com/geoq/workcells/work/31043)
+* [Easy and intuitive](http://geo-q.com/geoq/workcells/work/31043)
 * Built for the cloud
 * Open source and open data standards
-* No Licensing (HTML5) web browser based (desktop, laptop, mobile)
-* Automated topology deconfliction
+* No Licensing (HTML5) web-browser-based (desktop, laptop, mobile)
+* Automated deconfliction of damage classes (topology)
 
 **Transformation:** Unclassified Agility & Rapid Prototyping "Concept Car" to drive changes in traditional engineering and acquisition. 
 * We can validate ideas in days/weeks.
 * Following the [TechFAR](https://github.com/WhiteHouse/playbook/blob/gh-pages/_includes/techfar-online.md) and [U.S. Digital Services Playbook](https://playbook.cio.gov/)
-* Recycling tax payer funded code
+* Recycling taxpayer-funded code
 
-**Business Analytics:** real-time, continuous and self-service
+**Business Analytics:** Enabling real-time, continuous and self-service access to data.
 * [Timeline](http://geo-events.org/incidents/2/geo-huntsville-blueprint-for-safety-bfs-pilot/#)
 * Project, job and work cell status
 * Static and dynamic reporting
 
-[**Gamification:**](http://54.89.91.115/projects/) Engage Work Force and incentivize quality
+[**Gamification:**](http://54.89.91.115/projects/) Engage the work force and incentivize quality
 * Promote quality and quantify tradecraft with points and badges
 * Supports standardized web training (EdX)
 
-**Feedback:** [Non Biased Testing and evaluation](https://github.com/ngageoint/geoq/issues)
+**Feedback:** [Non-biased testing and evaluation](https://github.com/ngageoint/geoq/issues)
 
 **Change the Geoint Collaboration Model** (fishing poles)
 * Teaching others to take the lead and manage events
 * Transcend legal and policy hurdles
 
-**What's Next?** Operational integration and mission, temporal analysis, Geo?, GeoSwarm, GeoGig and Open Source Stack, GitHub Auction, Harvester, ...
+**Consequence:** [Moore, Oklahoma](https://www.fema.gov/blog/2013-06-07/big-picture-role-mapping-assessing-disaster-damages) (Helicopter news footage, Real-time, East, West, Home collaboration, Assessment was >90% complete and accurate before first traditional image, clean topology, Gamification)
+
+**What's Next?** Operational integration and mission, temporal analysis, Geo?, GeoSwarm, GeoGig and Open Source Stack, GitHub Auction, Harvester ...
