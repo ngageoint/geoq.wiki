@@ -1,1 +1,0 @@
-[![Slide 5](images/Slide5.png)](https://github.com/ngageoint/geoq/wiki/Presentation-Page-6)
