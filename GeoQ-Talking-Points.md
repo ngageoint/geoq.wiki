@@ -14,12 +14,12 @@ Launched April 4th 2014.
 * White House Fellows, FEMA, Huntsville, Civil Air Patrol, [NPLI](http://npli.sph.harvard.edu/), universities, industry, private citizens, and others
 
 **Implemented Ideas:** To generate efficiencies and innovation in tradecraft, tools, and techniques.
-* # [Common Work Flow](https://raw.githubusercontent.com/wiki/ngageoint/geoq/images/Slide7.png) (Local, State, Tribal, Federal, IC, DoD, Foreign Partners) - Projects, Jobs and Work cells - unassigned, assigned, in work, awaiting review, completed
-* # [Crowd Sourcing](https://raw.githubusercontent.com/wiki/ngageoint/geoq/images/Slide3.png)
-* # [Area vs. Image:](https://raw.githubusercontent.com/wiki/ngageoint/geoq/images/Slide3.png) eliminate imagery overlap (begin to think outside the frame)
-* # [Common and Structured Observations](https://raw.githubusercontent.com/wiki/ngageoint/geoq/images/Slide4.png)
-* # Expose dynamic content in real-time to [GeoQ analysts](https://raw.githubusercontent.com/wiki/ngageoint/geoq/images/Slide5.png), [COPs](http://www.geo-events.org/incidents/12/2015-fis-world-alpine-ski-championships/#), and products
-* # Integrated QA/QC
+* [Common Work Flow](https://raw.githubusercontent.com/wiki/ngageoint/geoq/images/Slide7.png) (Local, State, Tribal, Federal, IC, DoD, Foreign Partners) - Projects, Jobs and Work cells - unassigned, assigned, in work, awaiting review, completed
+* [Crowd Sourcing](https://raw.githubusercontent.com/wiki/ngageoint/geoq/images/Slide3.png)
+* [Area vs. Image:](https://raw.githubusercontent.com/wiki/ngageoint/geoq/images/Slide3.png) eliminate imagery overlap (begin to think outside the frame)
+* [Common and Structured Observations](https://raw.githubusercontent.com/wiki/ngageoint/geoq/images/Slide4.png)
+* Expose dynamic content in real-time to [GeoQ analysts](https://raw.githubusercontent.com/wiki/ngageoint/geoq/images/Slide5.png), [COPs](http://www.geo-events.org/incidents/12/2015-fis-world-alpine-ski-championships/#), and products
+* Integrated QA/QC
 * Rapidly integrate traditional and nontraditional/evolving [data sources](https://raw.githubusercontent.com/wiki/ngageoint/geoq/images/Slide6.png) and services (data tsunami)
 * Built for centralized or federated data discovery and dissemination
 * [Easy and intuitive](http://geo-q.com/geoq/workcells/work/31043)
