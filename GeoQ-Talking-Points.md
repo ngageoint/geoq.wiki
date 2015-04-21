@@ -30,7 +30,7 @@ Launched April 4th 2014.
 
 **Transformation:** Unclassified Agility & Rapid Prototyping "Concept Car" to drive changes in traditional engineering and acquisition. 
 * We can validate ideas in days/weeks.
-* Following the [TechFAR](https://github.com/WhiteHouse/playbook/blob/gh-pages/_includes/techfar-online.md) and [U.S. Digital Services Playbook](https://playbook.cio.gov/)
+* Following the [TechFAR](https://github.com/WhiteHouse/playbook/blob/gh-pages/_includes/techfar-online.md), [2012 Digital Government Strategy](https://www.whitehouse.gov/sites/default/files/omb/egov/digital-government/digital-government-strategy.pdf), and [U.S. Digital Services Playbook](https://playbook.cio.gov/)
 * Recycling taxpayer-funded code
 
 **Business Analytics:** Enabling real-time, continuous and self-service access to data.
