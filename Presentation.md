@@ -1,1 +1,0 @@
-[[/images/Slide1.png]]
