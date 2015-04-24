@@ -1,6 +1,6 @@
 
 <img src="http://geo-q.com/static/images/GeoQ-Logo.png" width="150" height="150" />
-# [GeoQ](http://geo-q.com/geoq/) on GitHub - What are we accomplishing so far?
+# [GeoQ](https://raw.githubusercontent.com/wiki/ngageoint/geoq/doc/Combined%20GitHub%20GeoQ%20Fact%20Sheetrdb%20WITH%20PUB%20REL.docx) on GitHub - What are we accomplishing so far?
 Launched April 4th 2014. 
 ***
 **Transparency:** Engaging all levels of government, industry, academia, and others through understanding, ideas, and insight.
@@ -54,6 +54,6 @@ Launched April 4th 2014.
 * Colorado Floods
 * DeCalb County Civil Air Patrol Exercise
 
-
+[**Test and Evaluation**](http://geo-q.com/)
 
 **What's Next?** Operational integration and mission, temporal analysis, Geo?, GeoSwarm, GeoGig and Open Source Stack, GitHub Auction, Harvester ...
