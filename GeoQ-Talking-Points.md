@@ -48,6 +48,12 @@ Launched April 4th 2014.
 * Teaching others to take the lead and manage events (federation of workload)
 * Transcend legal and policy hurdles
 
-**Consequence:** [Moore, Oklahoma](https://www.fema.gov/blog/2013-06-07/big-picture-role-mapping-assessing-disaster-damages) (Helicopter news footage, Real-time, East, West, Home collaboration, Assessment was >90% complete and accurate before first traditional image, clean topology, gamification)
+**Consequence:** 
+* [Moore, Oklahoma](https://www.fema.gov/blog/2013-06-07/big-picture-role-mapping-assessing-disaster-damages) (Helicopter news footage, Real-time, East, West, Home collaboration, Assessment was >90% complete and accurate before first traditional image, clean topology, gamification)
+* [Typhoon Maysak](https://raw.githubusercontent.com/wiki/ngageoint/geoq/images/Tyhpoon_Maysak_Chuuk_Islands_MapBackground_U.jpg)
+* Colorado Floods
+* DeCalb County Civil Air Patrol Exercise
+
+
 
 **What's Next?** Operational integration and mission, temporal analysis, Geo?, GeoSwarm, GeoGig and Open Source Stack, GitHub Auction, Harvester ...
