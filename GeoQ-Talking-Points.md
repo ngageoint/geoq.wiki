@@ -54,7 +54,7 @@ Launched April 4th 2014.
 * Colorado Floods
 * [Typhoon Maysak](https://raw.githubusercontent.com/wiki/ngageoint/geoq/images/Tyhpoon_Maysak_Chuuk_Islands_MapBackground_U.jpg)
 * DeCalb County Civil Air Patrol Exercise
-* [Nepal Earthquake](
+* [Nepal Earthquake](https://app03.ozone.nga.mil/geoq/geoq/projects/13)
 
 [**Test and Evaluation**](http://geo-q.com/)
 
