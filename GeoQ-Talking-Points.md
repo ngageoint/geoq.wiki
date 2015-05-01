@@ -18,11 +18,11 @@ Launched April 4th 2014.
 * [Crowd Sourcing](https://raw.githubusercontent.com/wiki/ngageoint/geoq/images/Slide3.png)
 * [Area vs. Image:](https://raw.githubusercontent.com/wiki/ngageoint/geoq/images/Slide3.png) eliminate imagery overlap (begin to think outside the frame)
 * [Common and Structured Observations](https://raw.githubusercontent.com/wiki/ngageoint/geoq/images/Slide4.png)
-* Expose dynamic content in real-time to [GeoQ analysts](https://raw.githubusercontent.com/wiki/ngageoint/geoq/images/Slide5.png), [COPs](https://app02.ozone.nga.mil/django/incidents/173/2015-nepal-earthquake/#), and products
+* Expose dynamic content in real-time to [GeoQ analysts](https://raw.githubusercontent.com/wiki/ngageoint/geoq/images/Slide5.png), [COPs*](https://app02.ozone.nga.mil/django/incidents/173/2015-nepal-earthquake/#), and products
 * Integrated QA/QC
 * Rapidly integrate traditional and nontraditional/evolving [data sources](https://raw.githubusercontent.com/wiki/ngageoint/geoq/images/Slide6.png) and services (data tsunami)
 * Built for centralized or federated data discovery and dissemination
-* [Easy and intuitive](https://app03.ozone.nga.mil/geoq/geoq/workcells/work/6768)
+* [Easy and intuitive*](https://app03.ozone.nga.mil/geoq/geoq/workcells/work/6768)
 * Built for the cloud
 * Open source and open data standards
 * No Licensing (HTML5) web-browser-based (desktop, laptop, mobile)
@@ -35,8 +35,8 @@ Launched April 4th 2014.
 
 **Business Analytics:** Enabling real-time, continuous and self-service access to data.
 * [Timeline](http://geo-events.org/incidents/2/geo-huntsville-blueprint-for-safety-bfs-pilot/#)
-* [Project, job and work cell status](https://app03.ozone.nga.mil/geoq/geoq/jobs/48/)
-* [Dynamic and static reporting](https://app03.ozone.nga.mil/geoq/geoq/jobs/metrics/48) of resources and response
+* [Project, job and work cell status*](https://app03.ozone.nga.mil/geoq/geoq/jobs/48/)
+* [Dynamic and static reporting*](https://app03.ozone.nga.mil/geoq/geoq/jobs/metrics/48) of resources and response
 
 [**Gamification:**](http://54.89.91.115/projects/) Engage the work force and incentivize quality
 * Promote quality and quantify tradecraft with [points and badges](https://raw.githubusercontent.com/wiki/ngageoint/geoq/images/Slide4.png)
@@ -54,6 +54,6 @@ Launched April 4th 2014.
 * Colorado Floods
 * [Typhoon Maysak](https://raw.githubusercontent.com/wiki/ngageoint/geoq/images/Tyhpoon_Maysak_Chuuk_Islands_MapBackground_U.jpg)
 * DeCalb County Civil Air Patrol Exercise
-* [Nepal Earthquake](https://app03.ozone.nga.mil/geoq/geoq/projects/13)
-
+* [Nepal Earthquake*](https://app03.ozone.nga.mil/geoq/geoq/projects/13)
+* [Data Source for Nepal](http://nga.maps.arcgis.com/home/)
 **What's Next?** Operational integration and mission, temporal analysis, Geo?, GeoSwarm, GeoGig and Open Source Stack, GitHub Auction, Harvester ...
