@@ -57,4 +57,10 @@ Launched April 4th 2014.
 * [Nepal Earthquake*](https://app03.ozone.nga.mil/geoq/geoq/projects/13)
 * [Data Source for Nepal](http://nga.maps.arcgis.com/home/)
 
+**The Way Forward?**
+* Integration with open source tools and crowds
+* Join us on Github
+* Pull our code and use as you wish 
+* Further discussions on workflow and lessons learned
+
 **What's Next?** Operational integration and mission, temporal analysis, Geo?, GeoSwarm, GeoGig and Open Source Stack, GitHub Auction, Harvester ...
