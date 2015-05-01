@@ -56,4 +56,5 @@ Launched April 4th 2014.
 * DeCalb County Civil Air Patrol Exercise
 * [Nepal Earthquake*](https://app03.ozone.nga.mil/geoq/geoq/projects/13)
 * [Data Source for Nepal](http://nga.maps.arcgis.com/home/)
+
 **What's Next?** Operational integration and mission, temporal analysis, Geo?, GeoSwarm, GeoGig and Open Source Stack, GitHub Auction, Harvester ...
