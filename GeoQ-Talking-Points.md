@@ -15,7 +15,7 @@ Launched April 4th 2014.
 
 **Implemented Ideas:** To generate efficiencies and innovation in tradecraft, tools, and techniques.
 * [Common Work Flow](https://raw.githubusercontent.com/wiki/ngageoint/geoq/images/Slide7.png) (Local, State, Tribal, Federal, IC, DoD, Foreign Partners) - Projects, Jobs and Work cells - unassigned, assigned, in work, awaiting review, completed
-* [Crowd Sourcing](https://raw.githubusercontent.com/wiki/ngageoint/geoq/images/Slide3.png)
+* [Crowd Sourcing:](https://raw.githubusercontent.com/wiki/ngageoint/geoq/images/Slide3.png) tailor you own crowd
 * [Area vs. Image:](https://raw.githubusercontent.com/wiki/ngageoint/geoq/images/Slide3.png) eliminate imagery overlap (begin to think outside the frame)
 * [Common and Structured Observations](https://raw.githubusercontent.com/wiki/ngageoint/geoq/images/Slide4.png)
 * Expose dynamic content in real-time to [GeoQ analysts](https://raw.githubusercontent.com/wiki/ngageoint/geoq/images/Slide5.png), [COPs*](https://app02.ozone.nga.mil/django/incidents/173/2015-nepal-earthquake/#), and products
