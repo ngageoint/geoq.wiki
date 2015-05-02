@@ -51,9 +51,9 @@ Launched April 4th 2014.
 
 **Consequence:** 
 * [Moore, Oklahoma](https://www.fema.gov/blog/2013-06-07/big-picture-role-mapping-assessing-disaster-damages) (Helicopter news footage, Real-time, East, West, Home collaboration, Assessment was >90% complete and accurate before first traditional image, clean topology, gamification)
-* Colorado Floods
+* [Colorado Floods](http://femacontract.com/tag/nga/)
 * [Typhoon Maysak](https://raw.githubusercontent.com/wiki/ngageoint/geoq/images/Tyhpoon_Maysak_Chuuk_Islands_MapBackground_U.jpg)
-* DeCalb County Civil Air Patrol Exercise
+* [Civil Air Patrol Exercises](http://www.waaytv.com/appnews/civil-air-patrol-training-drill-in-fort-payne/article_251be234-ec62-11e4-8a34-cf65a8b687aa.html)
 * [Nepal Earthquake*](https://app03.ozone.nga.mil/geoq/geoq/projects/13)
 * [Data Source for Nepal](http://nga.maps.arcgis.com/home/)
 
