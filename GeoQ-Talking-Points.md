@@ -24,8 +24,8 @@ Launched April 4th 2014.
 * Built for centralized or federated data discovery and dissemination
 * [Easy and intuitive*](https://app03.ozone.nga.mil/geoq/geoq/workcells/work/6768)
 * Built for the cloud
-* Open source, Open APIs and open data standards
-* No Licensing (HTML5) web-browser-based (desktop, laptop, mobile)
+* Open source, open APIs and open data standards
+* No licensing (HTML5) web-browser-based (desktop, laptop, mobile)
 * Automated deconfliction of damage classes (topology)
 
 **Transformation:** Unclassified Agility & Rapid Prototyping "Concept Car" to drive changes in traditional engineering and acquisition. 
