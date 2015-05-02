@@ -24,7 +24,7 @@ Launched April 4th 2014.
 * Built for centralized or federated data discovery and dissemination
 * [Easy and intuitive*](https://app03.ozone.nga.mil/geoq/geoq/workcells/work/6768)
 * Built for the cloud
-* Open source and open data standards
+* Open source, Open APIs and open data standards
 * No Licensing (HTML5) web-browser-based (desktop, laptop, mobile)
 * Automated deconfliction of damage classes (topology)
 
