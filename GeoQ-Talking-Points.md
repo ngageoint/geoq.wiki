@@ -13,7 +13,7 @@ Launched April 4th 2014.
 **Participating and Partnering on the WWW:** 
 * [White House Fellows](https://www.whitehouse.gov/innovationfellows/projects), FEMA, [Geo Huntsville](https://github.com/ngageoint/geoq/wiki/Geo-Huntsville), Civil Air Patrol, [NPLI](http://npli.sph.harvard.edu/), universities, industry, private citizens, and others
 
-**Implemented Ideas:** To generate efficiencies and innovation in tradecraft, tools, and techniques.
+**[Implemented Ideas:](http://eoe.aag.org/wp-content/uploads/2014/11/Wolpert_NGA.pdf)** To generate efficiencies and innovation in tradecraft, tools, and techniques.
 * [Common Work Flow](https://raw.githubusercontent.com/wiki/ngageoint/geoq/images/Slide7.png) (Local, State, Tribal, Federal, IC, DoD, Foreign Partners) - Projects, Jobs and Work cells - unassigned, assigned, in work, awaiting review, completed
 * [Crowd Sourcing:](https://raw.githubusercontent.com/wiki/ngageoint/geoq/images/Slide3.png) tailor you own crowd
 * [Area vs. Image:](https://raw.githubusercontent.com/wiki/ngageoint/geoq/images/Slide3.png) eliminate imagery overlap (begin to think outside the frame)
