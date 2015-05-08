@@ -11,7 +11,7 @@ Launched April 4th 2014.
 * [GeoQ GitHub Map](http://jrvis.com/red-dwarf/?user=ngageoint&repo=geoq)
 
 **Participating and Partnering on the WWW:** 
-* [White House Fellows](https://www.whitehouse.gov/innovationfellows/projects), FEMA, [Geo Huntsville](https://github.com/ngageoint/geoq/wiki/Geo-Huntsville), Civil Air Patrol, [NPLI](http://npli.sph.harvard.edu/), universities, industry [(Fulcrum)](http://youtu.be/-ea88Gqkqrg), private citizens, and others
+* [White House Fellows](https://www.whitehouse.gov/innovationfellows/projects), FEMA, [Geo Huntsville](https://github.com/ngageoint/geoq/wiki/Geo-Huntsville), Civil Air Patrol, [NPLI](http://npli.sph.harvard.edu/), universities, industry [(Fulcrum](http://youtu.be/-ea88Gqkqrg), [Mapillary)](https://www.mapillary.com/integrations.html), private citizens, and others
 
 **[Implemented Ideas:](http://eoe.aag.org/wp-content/uploads/2014/11/Wolpert_NGA.pdf)** To generate efficiencies and innovation in tradecraft, tools, and techniques.
 * [Common Work Flow](https://raw.githubusercontent.com/wiki/ngageoint/geoq/images/Slide7.png) (Local, State, Tribal, Federal, IC, DoD, Foreign Partners) - Projects, Jobs and Work cells - unassigned, assigned, in work, awaiting review, completed
