@@ -17,7 +17,7 @@ Data Types currently supported are:  _WMS, KML, GeoRSS, ESRI Identifiable MapSer
 
 **APIs**
 
-The following endpoints can be used to Access data remotely:
+The following endpoints can be used to access data remotely:
 
     http://server/geoq/api/layers.json
     http://server/geoq/api/jobs/<id>.geojson
