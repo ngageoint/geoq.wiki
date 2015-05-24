@@ -1,5 +1,5 @@
 
-<img src="http://geo-q.com/static/images/GeoQ-Logo.png" width="150" height="150" />
+<img src="https://geo-q.com/geoq-static/images/GeoQ-Logo.png" width="150" height="150" />
 # [GeoQ](https://raw.githubusercontent.com/wiki/ngageoint/geoq/doc/Combined%20GitHub%20GeoQ%20Fact%20Sheetrdb%20WITH%20PUB%20REL.docx) on GitHub - What are we accomplishing so far?
 Launched April 4th 2014. 
 ***
