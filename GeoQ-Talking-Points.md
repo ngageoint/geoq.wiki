@@ -65,4 +65,4 @@ Launched April 4th 2014.
 
 **What's Next?** Temporal Analysis, Geo?, GeoSwarm, GeoGig and Open Source Stack, GitHub Auction, Harvester ...
 
-[**GeoQ In The News**](https://github.com/ngageoint/geoq/wiki/GeoQ-In-The-News)
+[**In The News**](https://github.com/ngageoint/geoq/wiki/In-The-News)
