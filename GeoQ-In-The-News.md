@@ -4,7 +4,7 @@
 [<img src="https://www.whitehouse.gov/profiles/forall/modules/custom/gov_whitehouse_www/images/icons/wh_logo_seal.png" width="75" height="50" />](https://www.youtube.com/watch?v=X8eiXjbhfOc#t=26m13s "White House")
 [<img src="http://www.shermanreport.com/wp-content/uploads/2013/08/Forbes-logo.jpg" width="100" height="50" />](http://www.forbes.com/sites/federicoguerrini/2014/12/29/the-white-house-strategy-to-improve-disaster-resilience-unlock-data-and-challenge-innovators-to-make-the-most-out-of-them/ "Forbes")
 
-* [Reuters](http://www.reuters.com/article/2015/05/22/us-usa-military-nga-idUSKBN0O72JE20150522)
+* [Business Insider](http://www.businessinsider.com/r-intelligence-agency-opening-up-to-a-changing-world-2015-5)
 * [Forbes](http://www.forbes.com/sites/federicoguerrini/2014/12/29/the-white-house-strategy-to-improve-disaster-resilience-unlock-data-and-challenge-innovators-to-make-the-most-out-of-them/)
 * [Washington Post](http://www.washingtonpost.com/business/on-it/white-house-hosts-forum-to-discuss-open-data-and-public-safety/2014/01/17/ec7616ba-7d46-11e3-93c1-0e888170b723_story.html)
 * [Federal Times](http://archive.federaltimes.com/article/20140703/FEDIT/307030010/NGA-taps-crowd-improve-disaster-response)
