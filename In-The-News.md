@@ -6,7 +6,6 @@
 [<img src="http://www.shermanreport.com/wp-content/uploads/2013/08/Forbes-logo.jpg" width="200" height="100" />](http://www.forbes.com/sites/federicoguerrini/2014/12/29/the-white-house-strategy-to-improve-disaster-resilience-unlock-data-and-challenge-innovators-to-make-the-most-out-of-them/ "Forbes")
 [<img src="https://pbs.twimg.com/profile_images/378800000252568100/7a366ac8d0f934b5318e721ba049e9b1_400x400.png" width="100" height="100" />](http://www.washingtonpost.com/business/on-it/white-house-hosts-forum-to-discuss-open-data-and-public-safety/2014/01/17/ec7616ba-7d46-11e3-93c1-0e888170b723_story.html/ "The Washington Post")
 [<img src="http://fcw.com/design/gig/fcw/2012/img/fcw-logo.png" width="200" height="100" />](http://fcw.com/Articles/2014/03/17/Why-maps-matter.aspx?Page=2/ "Federal Computer Week")
-
 [<img src="http://twimgs.com/infoweek/green/020810/IW_Government.gif" width="200" height="75" />](http://www.informationweek.com/government/mobile-and-wireless/white-house-showcases-disaster-response-tools/d/d-id/1297765 "Information Week")
 
 * [Business Insider](http://www.businessinsider.com/r-intelligence-agency-opening-up-to-a-changing-world-2015-5)
