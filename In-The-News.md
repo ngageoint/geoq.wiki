@@ -27,22 +27,9 @@
 [<img src="http://www.uscg.mil/hq/cg5/cg544/images/CG-FAC%20Logo_Updated%2013AUG2012.png" width="100" height="100" />](http://www.uscg.mil/hq/cg5/cg544/Waves%20on%20the%20Waterfront/WOW%20APRIL%202013.pdf "Waves On The Waterfront")
 [<img src="https://pbs.twimg.com/profile_images/3608414359/dd102f2c526e78c87cc63d886bb19d47_400x400.png" width="100" height="100" />](http://breakingdefense.com/2013/11/intel-maps-from-nga-help-boost-philippine-disaster-response-4-more-ospreys/ "Breaking Defense")
 [<img src="http://www.geospatialworld.net/images/geospatial-world-weekly-logo-8jul2014.jpg" width="100" height="75" />](http://geospatialworld.net/News/View.aspx?id=28796_Article "Geospatial World Weekly")
-
-http://www.geospatialworld.net/images/geospatial-world-weekly-logo-8jul2014.jpg
-
-* [Directions Magazine](http://www.directionsmag.com/pressreleases/nga-publishes-gamification-software-to-github/421617)
-
-
-* [GNC](http://gcn.com/blogs/pulse/2014/10/nga-gamification.aspx)
-* [Federal News Radio](http://gcn.com/blogs/pulse/2014/10/nga-gamification.aspx)
-* Twitter
-* Pathfinder
-* FaceBook
-
-* Geospatial World Weekly
-* Open Gov
-* Fed OSS
-
-
-* FEMA Pub
-
+[<img src="http://static1.squarespace.com/static/54bd1386e4b0d1f230da858d/54eb2d45e4b0904aceb716c5/55129446e4b03b1ef948005f/1427281700137/ctovision.jpg" width="100" height="75" />](https://ctovision.com/2014/05/nga-continues-engage-open-source-community-via-github/ "CTOVision")
+[<img src="https://fbcdn-profile-a.akamaihd.net/hprofile-ak-xaf1/v/t1.0-1/p200x200/10402708_724884624227348_5764443793517281552_n.jpg?oh=b93ed1c1bdba988b00e4ef3b16c37e67&oe=560297A4&__gda__=1442885400_018ab0bb9e0de817ca1928d55a211b2e" width="100" height="100" />](http://www.tmcnet.com/usubmit/2014/04/12/7775179.htm "TMC News")
+[<img src="http://www.geohuntsville.org/logo.png" width="125" height="100" />](http://www.directionsmag.com/entry/nga-evolves-mission-to-next-phase-of-intelligence-immersion/395014 "Geo Huntsville")
+[<img src="https://pbs.twimg.com/profile_images/2620163192/j143q33k69loivqmp2dg_400x400.gif" width="100" height="100" />](https://www.fema.gov/news-release/2014/09/09/2013-colorado-floods-federal-assistance-fact-sheet "FEMA")
+[<img src="http://i.forbesimg.com/media/lists/companies/facebook_416x416.jpg" width="100" height="100" />](https://www.facebook.com/NatlGEOINTAgency/photos/a.239574056086961.71049.232421426802224/788652234512471/ "Facebook")
+[<img src="http://ctovision.com/wp-content/uploads/GCN.png" width="100" height="100" />](http://gcn.com/blogs/pulse/2014/10/nga-gamification.aspx "Government Computer News")
