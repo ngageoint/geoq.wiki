@@ -1,6 +1,6 @@
 
 <img src="https://raw.githubusercontent.com/wiki/ngageoint/geoq/images/GeoQ-Logo.png" width="150" height="150" />
-# [GeoQ](https://raw.githubusercontent.com/wiki/ngageoint/geoq/doc/Combined%20GitHub%20GeoQ%20Fact%20Sheetrdb%20WITH%20PUB%20REL.docx) on GitHub - In the news
+# [GeoQ](https://raw.githubusercontent.com/wiki/ngageoint/geoq/doc/Combined%20GitHub%20GeoQ%20Fact%20Sheetrdb%20WITH%20PUB%20REL.docx) on GitHub - In The News
 ***
 [<img src="http://cdn2.btrstatic.com/pics/hostpics/thumbs/8f08d5fd-f8d3-4364-a829-39c47e172de8_t_128.jpg" width="100" height="100" />](http://trajectorymagazine.com/got-geoint/item/1946-podcast-geo-huntsville-nga.html "Blog Talk Radio")
 [<img src="https://pbs.twimg.com/profile_images/3379693153/1008914c0ae75c9efb5f9c0161fce9a2_400x400.png" width="100" height="100" />](http://www.reuters.com/article/2015/05/22/us-usa-military-nga-idUSKBN0O72JE20150522 "Reuters")
