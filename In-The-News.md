@@ -1,10 +1,13 @@
 ***Transparency - Our Work In The News:***
 
+
+[<img src="http://cdn2.btrstatic.com/pics/hostpics/thumbs/8f08d5fd-f8d3-4364-a829-39c47e172de8_t_128.jpg" width="100" height="100" />](http://www.blogtalkradio.com/gotgeoint/2015/05/26/geo-huntsville-nga "Blog Talk Radio")
 [<img src="https://pbs.twimg.com/profile_images/3379693153/1008914c0ae75c9efb5f9c0161fce9a2_400x400.png" width="100" height="100" />](http://www.reuters.com/article/2015/05/22/us-usa-military-nga-idUSKBN0O72JE20150522 "Reuters")
 [<img src="https://pbs.twimg.com/profile_images/508960761826131968/LnvhR8ED_400x400.png" width="100" height="100" />](http://security.blogs.cnn.com/?s=nga+tornado "CNN")
 [<img src="https://www.whitehouse.gov/profiles/forall/modules/custom/gov_whitehouse_www/images/icons/wh_logo_seal.png" width="175" height="100" />](https://www.youtube.com/watch?v=X8eiXjbhfOc#t=26m13s "White House")
 [<img src="http://www.shermanreport.com/wp-content/uploads/2013/08/Forbes-logo.jpg" width="200" height="100" />](http://www.forbes.com/sites/federicoguerrini/2014/12/29/the-white-house-strategy-to-improve-disaster-resilience-unlock-data-and-challenge-innovators-to-make-the-most-out-of-them/ "Forbes")
 [<img src="https://pbs.twimg.com/profile_images/378800000252568100/7a366ac8d0f934b5318e721ba049e9b1_400x400.png" width="100" height="100" />](http://www.washingtonpost.com/business/on-it/white-house-hosts-forum-to-discuss-open-data-and-public-safety/2014/01/17/ec7616ba-7d46-11e3-93c1-0e888170b723_story.html "The Washington Post")
+[<img src="https://pbs.twimg.com/profile_images/519538829858852865/Rw_sIo6T.png" width="100" height="100" />](https://storify.com/NGA_GEOINT/nga-geo-energy-summit/ "Storify")
 [<img src="http://fcw.com/design/gig/fcw/2012/img/fcw-logo.png" width="200" height="100" />](http://fcw.com/Articles/2014/03/17/Why-maps-matter.aspx?Page=2/ "Federal Computer Week")
 [<img src="http://library.ustda.gov/images/FNRlogo.jpg" width="100" height="100" />](http://www.federalnewsradio.com/476/3594664/Saving-lives-one-mobile-app-at-a-time "Federal News Radio")
 [<img src="http://twimgs.com/infoweek/green/020810/IW_Government.gif" width="200" height="75" />](http://www.informationweek.com/government/mobile-and-wireless/white-house-showcases-disaster-response-tools/d/d-id/1297765 "Information Week")
@@ -14,6 +17,7 @@
 [<img src="https://pbs.twimg.com/profile_images/655543016/CIO4cotwittersquare.gif" width="100" height="100" />](http://www.cio.com/article/2896587/developer/feds-look-to-developers-to-improve-big-data-open-source-projects.html "CIO")
 [<img src="http://www.adweek.com/fishbowldc/wp-content/uploads/sites/10/2014/05/nextgov.jpg" width="100" height="75" />](http://www.nextgov.com/big-data/2014/01/saving-lives-government-data/76826/ "Nextgov")
 [<img src="http://idge.staticworld.net/nww/nww_logo_300x300.png" width="100" height="100" />](http://www.networkworld.com/article/2226139/applications/white-house-goes-nuts-with-safety-hashtags--apps-and-other-online-tools.html "Network World")
+[<img src="http://globalthinkers.foreignpolicy.com/images/logo.svg" width="100" height="100" />](https://foreignpolicy.com/2015/05/26/situation-report-anbar-is-on-u-s-officials-arguing-with-themselves-chinese-naval-modernization-and-lots-more/ "Foriegnpolicy.com")
 [<img src="https://pbs.twimg.com/profile_images/557971006124343296/5Z2L0Lsn_400x400.jpeg" width="100" height="100" />](http://www.emergencymgmt.com/disaster/How-the-Sharing-Economy-Is-Changing-Disaster-Recovery.html "Emergency Management")
 [<img src="https://pbs.twimg.com/profile_images/378800000655903527/0f7efa63cc7b693ee10076784dd5a075_400x400.png" width="125" height="100" />](https://actiac.org/custom-links/10005/54950/62288 "ACT-IAC")
 [<img src="http://m.c.lnkd.licdn.com/media/p/8/005/056/1b3/13ad30e.png" width="125" height="100" />](http://www.fiercegovernmentit.com/story/nga-releases-open-source-code-github/2014-04-07 "Fierce Government IT")
@@ -42,3 +46,4 @@
 [<img src="http://www.flcsoutheast.org/img/newslinklogo.png" width="175" height="100" />](http://newslink.federallabs.org/2014/11/05/nga-publishes-gamification-software-to-github/ "News Link")
 [<img src="https://sensorsandsystems.com/images/logo.png" width="175" height="100" />](https://sensorsandsystems.com/news/top-stories/corporate-news/35095-nga-publishes-gamification-software-to-github.html "Sensor and Systems")
 [<img src="https://pbs.twimg.com/profile_images/3157254004/d988305fdd810f1b722b679121cfc1e3_400x400.png" width="100" height="100" />](http://www.kmimediagroup.com/component/k2/424-articles-gif/q-a-letitia-a-long "KMI Media Group")
+[<img src="http://www.crowdsourcing.org/images/logo-header.png" width="175" height="75" />](http://www.crowdsourcing.org/search?q=geoq&c=0 "Crowdsourcing.org")
