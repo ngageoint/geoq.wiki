@@ -14,3 +14,18 @@ GeoQ is an Open Source (MIT License) application developed by NGA and available 
 Image formats currently supported are: _Image/png, image/png8, image/png24, image/jpeg, image/gif, image/tiff, image/tiff8, image/geotiff, image/geotiff8, image/svg, rss, kml, kmz, json, png, png8, png24, jpeg, jpg, gif, tiff, tiff8, geotiff, geotiff8, svg_
 
 Data Types currently supported are:  _WMS, KML, GeoRSS, ESRI Identifiable MapServer, ESRI Tiled Map Service, ESRI Dynamic Map Layer, ESRI Feature Layer, GeoJSON, ESRI Clustered Feature Layer, GPX, WMTS, Social Networking Links, Web Data Link, Bing, Google Maps, Yandex, Leaflet Tile Layer_
+
+**APIs**
+
+The following endpoints can be used to access data remotely:
+
+    http://server/geoq/api/layers.json
+    http://server/geoq/api/jobs/<id>.geojson
+    http://server/geoq/api/jobs/<id>/grid/job-workcells.geojson
+    http://server/geoq/api/jobs/<id>.kml
+    http://server/geoq/api/jobs/<id>.networked.kml
+    http://server/geoq/api/jobs/<id>.shp.zip (Workcells)
+    http://server/geoq/api/jobs/<id>.points.shp.zip
+    http://server/geoq/api/jobs/<id>.polygons.shp.zip
+    http://server/geoq/api/jobs/<id>features.json
+    http://server/geoq/api/jobs/<id>features.withlinks.json (With linked items)
