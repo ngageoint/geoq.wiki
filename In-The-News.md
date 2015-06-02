@@ -52,3 +52,4 @@
 [<img src="https://pbs.twimg.com/profile_images/3157254004/d988305fdd810f1b722b679121cfc1e3_400x400.png" width="100" height="100" />](http://www.kmimediagroup.com/component/k2/424-articles-gif/q-a-letitia-a-long "KMI Media Group")
 [<img src="http://www.crowdsourcing.org/images/logo-header.png" width="175" height="75" />](http://www.crowdsourcing.org/search?q=geoq&c=0 "Crowdsourcing.org")
 [<img src="https://clavin.bericotechnologies.com/wp-content/uploads/2015/04/geoint2013-2.gif" width="100" height="100" />](http://geointv.com/archive/geoint-2013-keynote-letitia-a-long/ "40 minutes and 40 seconds")
+[<img src="https://web.fulcrumapp.com/assets/registration/logo-fulcrum@2x-9856970208a64086967f89280edd8c99.png" width="150" height="75" />](https://www.youtube.com/watch?v=-ea88Gqkqrg "Fulcrum App")
