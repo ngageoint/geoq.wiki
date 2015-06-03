@@ -1,3 +1,5 @@
+<img src="https://raw.githubusercontent.com/wiki/ngageoint/geoq/images/GeoQ-Logo.png" width="150" height="150" />
+
 ## GeoQ - Emergency Analysis and Response
 
 ### Enterprise Crisis Management
