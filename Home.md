@@ -1,3 +1,5 @@
+<img src="https://raw.githubusercontent.com/wiki/ngageoint/geoq/images/GeoQ-Logo.png" width="150" height="150" />
+
 Welcome to **GeoQ** - the open-source, geographic tasking platform powered by [Django][django]
 , [Python][python] and [PostgreSQL][postgresql].
 
