@@ -66,3 +66,18 @@ Launched April 4th 2014.
 **What's Next?** Temporal Analysis, Geo?, GeoSwarm, GeoGig and Open Source Stack, GitHub Auction, Harvester ...
 
 [**In The News**](https://github.com/ngageoint/geoq/wiki/In-The-News)
+
+**Strategic Guidance** (If you don't know where you are going any path will get you there.)
+* 1. User focused and makes their job easier, faster, more accurate
+* 2. Rewards sharing and promotes tradecraft
+* 3. Enables work flow 
+* 4. Web browser based 
+* 5. Promotes agility/ federated access
+* 6. Integrated on all domains and transportable
+* 7. Open/common standards
+* 8. Open source
+* 9. Handheld compatible
+* 10. WWW accessible
+* 11. Supports disconnected operations
+* 12. OWF compatible
+* 13. Centralizes discovery
