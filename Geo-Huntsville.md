@@ -1,3 +1,5 @@
+<img src="http://cdn2.btrstatic.com/pics/hostpics/thumbs/8f08d5fd-f8d3-4364-a829-39c47e172de8_t_128.jpg" width="150" height="150" />
+
 ### Introduction
 
 GEO Huntsville is one of three economic development and jobs initiatives sponsored by Mayor Tommy Battle. For detailed information, see the [GEO Huntsville Homepage][geohuntsville]
