@@ -1,4 +1,4 @@
-<img src="http://cdn2.btrstatic.com/pics/hostpics/thumbs/8f08d5fd-f8d3-4364-a829-39c47e172de8_t_128.jpg" width="150" height="150" />
+<img src="http://www.geohuntsville.org/website/image/ir.attachment/26_5d96d66/datas" width="150" height="100" />
 
 ### Introduction
 
