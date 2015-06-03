@@ -1,3 +1,5 @@
+<img src="https://raw.githubusercontent.com/wiki/ngageoint/geoq/images/GeoQ-Logo.png" width="150" height="150" />
+
 The GeoQ team works with the open source community to deliver GeoQ, a geographic tasking platform designed to aid local, state, and national organizations coordinate activities during a crisis event . We are proud to be involved in developing, releasing and nurturing open source projects, helping to build and sustain communities (of analysts as well as coders) around them.
 
 Below are some examples of how GeoQ can aid communities during these emergency events:
