@@ -5,18 +5,18 @@ Launched April 4th 2014.
 ***
 **Transparency:** Engaging all levels of government, industry, academia, and others through understanding, ideas, insight and lessons learned.
 * [Crisis Support GitHub Repositories:](https://github.com/ngageoint) [GeoQ](https://github.com/ngageoint/geoq), [GeoEvents](https://github.com/ngageoint/geoevents), [RFI Generator](https://github.com/ngageoint/rfi-generator),  [Gamification Server](https://github.com/ngageoint/gamification-server), [3 - Chef Installers](https://github.com/ngageoint)
-* [CNN Video](http://security.blogs.cnn.com/?s=nga+tornado), [White House Briefing](https://www.youtube.com/watch?v=X8eiXjbhfOc#t=26m13s), [Forbes](http://www.forbes.com/sites/federicoguerrini/2014/12/29/the-white-house-strategy-to-improve-disaster-resilience-unlock-data-and-challenge-innovators-to-make-the-most-out-of-them/), [Washington Post](http://www.washingtonpost.com/business/on-it/white-house-hosts-forum-to-discuss-open-data-and-public-safety/2014/01/17/ec7616ba-7d46-11e3-93c1-0e888170b723_story.html), [World Bank](http://www.worldbank.org/en/events/2014/08/06/landconference2015#4), [Humanitarian Open Street Map Team (HOT) Summit 2015](http://summit.hotosm.org/program/), GEOINT Symposium [2014](http://geointv.com/archive/geoint-2013-keynote-letitia-a-long/) _(40:40)_, 2015, [GeoEnergy Summit](https://twitter.com/joefrancica/status/532553242484670464), [Top 30 Finalists for Igniting Innovation 2014](https://actiac.org/custom-links/10005/54950/62288) and [many other articles](https://github.com/ngageoint/geoq/wiki/images/Slide1.png)
+* [CNN Video](http://security.blogs.cnn.com/?s=nga+tornado), [White House Briefing](https://www.youtube.com/watch?v=X8eiXjbhfOc#t=26m13s), [Forbes](http://www.forbes.com/sites/federicoguerrini/2014/12/29/the-white-house-strategy-to-improve-disaster-resilience-unlock-data-and-challenge-innovators-to-make-the-most-out-of-them/), [Washington Post](http://www.washingtonpost.com/business/on-it/white-house-hosts-forum-to-discuss-open-data-and-public-safety/2014/01/17/ec7616ba-7d46-11e3-93c1-0e888170b723_story.html), [World Bank](http://www.worldbank.org/en/events/2014/08/06/landconference2015#4), [Humanitarian Open Street Map Team (HOT) Summit 2015](http://summit.hotosm.org/program/), GEOINT Symposium [2014](http://geointv.com/archive/geoint-2013-keynote-letitia-a-long/) _(40:40)_, 2015, [GeoEnergy Summit](https://twitter.com/joefrancica/status/532553242484670464), [Top 30 Finalists for Igniting Innovation 2014](https://actiac.org/custom-links/10005/54950/62288) and [many other articles](https://github.com/ngageoint/geoq/wiki/In-The-News)
 * [GeoQ is in the top 10 government repositories on GitHub](https://github.com/showcases/government)
 * GeoQ Telecon
 * [GeoQ GitHub Map](http://jrvis.com/red-dwarf/?user=ngageoint&repo=geoq)
 
 **Participating and Partnering on the WWW:** 
-* [White House Fellows](https://www.whitehouse.gov/innovationfellows/projects), [FEMA](https://www.fema.gov/blog/2013-06-07/big-picture-role-mapping-assessing-disaster-damages), [Geo Huntsville](https://github.com/ngageoint/geoq/wiki/Geo-Huntsville), [Civil Air Patrol](http://www.waaytv.com/appnews/civil-air-patrol-training-drill-in-fort-payne/article_251be234-ec62-11e4-8a34-cf65a8b687aa.html), [NPLI](http://npli.sph.harvard.edu/), universities, industry [(Fulcrum](http://youtu.be/-ea88Gqkqrg), [Mapillary)](https://www.mapillary.com/integrations.html), private citizens, and others
+* [White House Fellows](https://www.whitehouse.gov/innovationfellows/projects), [FEMA](https://www.fema.gov/blog/2013-06-07/big-picture-role-mapping-assessing-disaster-damages), [Geo Huntsville](https://github.com/ngageoint/geoq/wiki/Geo-Huntsville), [Civil Air Patrol](http://www.waaytv.com/appnews/civil-air-patrol-training-drill-in-fort-payne/article_251be234-ec62-11e4-8a34-cf65a8b687aa.html), [NPLI](http://npli.sph.harvard.edu/), universities, industry [(Fulcrum](http://youtu.be/-ea88Gqkqrg), [Mapillary)](https://www.mapillary.com/integrations.html), private citizens, and others. 
 
 **[Implemented Ideas:](http://eoe.aag.org/wp-content/uploads/2014/11/Wolpert_NGA.pdf)** To generate efficiencies and innovation in tradecraft, tools, and techniques.
 * [Common Work Flow](https://raw.githubusercontent.com/wiki/ngageoint/geoq/images/Slide7.png) (Local, State, Tribal, Federal, IC, DoD, Foreign Partners) - Projects, Jobs and Work cells - unassigned, assigned, in work, awaiting review, completed
-* [Crowd Sourcing:](https://raw.githubusercontent.com/wiki/ngageoint/geoq/images/Slide3.png) tailor you own crowd
-* [Area vs. Image:](https://raw.githubusercontent.com/wiki/ngageoint/geoq/images/Slide3.png) eliminate imagery overlap (begin to think outside the frame)
+* [Crowd Sourcing:](https://raw.githubusercontent.com/wiki/ngageoint/geoq/images/Slide3.png) tailor your own crowd
+* [Area vs. Image:](https://raw.githubusercontent.com/wiki/ngageoint/geoq/images/Slide3.png) eliminate imagery overlap (think outside the frame)
 * [Common and Structured Observations](https://raw.githubusercontent.com/wiki/ngageoint/geoq/images/Slide4.png)
 * Expose dynamic content in real-time to [GeoQ analysts](https://raw.githubusercontent.com/wiki/ngageoint/geoq/images/Slide5.png), [COPs*](https://app02.ozone.nga.mil/django/incidents/173/2015-nepal-earthquake/#), and products
 * Integrated QA/QC
@@ -29,9 +29,10 @@ Launched April 4th 2014.
 * Automated deconfliction of damage classes (topology)
 
 **Transformation:** Unclassified Agility & Rapid Prototyping "Concept Car" to drive changes in traditional engineering and acquisition. 
-* We can validate ideas in days/weeks.
+* We can validate ideas in days/weeks. (concept car)
 * Following the [TechFAR](https://github.com/WhiteHouse/playbook/blob/gh-pages/_includes/techfar-online.md), [2012 Digital Government Strategy](https://www.whitehouse.gov/sites/default/files/omb/egov/digital-government/digital-government-strategy.pdf), and [U.S. Digital Services Playbook](https://playbook.cio.gov/)
 * Recycling taxpayer-funded code
+* Providing industry real-time insight into our needs (show them not just tell them)
 
 **Business Analytics:** Enabling real-time, continuous and self-service access to data.
 * [Timeline](http://geo-events.org/incidents/2/geo-huntsville-blueprint-for-safety-bfs-pilot/#)
@@ -44,7 +45,7 @@ Launched April 4th 2014.
 
 **Feedback:** [Non-biased testing and evaluation](https://github.com/ngageoint/geoq/issues)
 
-**Change the Geoint Collaboration Model** (fishing poles)
+**Change the Geoint Collaboration Model:** (fishing poles)
 * Teaching others to take the lead and manage events (federation of workload)
 * Collaborate and coordinate with others in real-time
 * Transcend legal and policy hurdles
@@ -57,22 +58,20 @@ Launched April 4th 2014.
 * [Nepal Earthquake*](https://app03.ozone.nga.mil/geoq/geoq/projects/13)
 * [Data Source for Nepal](http://nga.maps.arcgis.com/home/)
 
-**The Way Forward?**
+**The Way Forward:**
 * Integration with open source tools and crowds
 * Join us on Github
 * Pull our code and use as you wish 
 * Further discussions on workflow and lessons learned
 
-**What's Next?** Temporal Analysis, Geo?, GeoSwarm, GeoGig and Open Source Stack, GitHub Auction, Harvester ...
+**What's Next:** Temporal Analysis, Geo?, GeoSwarm, GeoGig and Open Source Stack, GitHub Auction, Harvester ...
 
-[**In The News**](https://github.com/ngageoint/geoq/wiki/In-The-News)
-
-**Strategic Guidance** (If you don't know where you are going any path will get you there.)
+**Our Strategic Guidance:** (If you don't know where you are going any path will get you there.)
 * 1. User focused and makes their job easier, faster, more accurate
 * 2. Rewards sharing and promotes tradecraft
 * 3. Enables work flow 
 * 4. Web browser based 
-* 5. Promotes agility/ federated access
+* 5. Promotes agility/federated access
 * 6. Integrated on all domains and transportable
 * 7. Open/common standards
 * 8. Open source
@@ -81,3 +80,4 @@ Launched April 4th 2014.
 * 11. Supports disconnected operations
 * 12. OWF compatible
 * 13. Centralizes discovery
+* 14. Built for the cloud
