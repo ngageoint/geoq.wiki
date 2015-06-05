@@ -54,3 +54,4 @@
 [<img src="https://clavin.bericotechnologies.com/wp-content/uploads/2015/04/geoint2013-2.gif" width="100" height="100" />](http://geointv.com/archive/geoint-2013-keynote-letitia-a-long/ "40 minutes and 40 seconds")
 [<img src="https://web.fulcrumapp.com/assets/registration/logo-fulcrum@2x-9856970208a64086967f89280edd8c99.png" width="150" height="75" />](https://www.youtube.com/watch?v=-ea88Gqkqrg "Fulcrum App")
 [<img src="http://dacrosby.com/wp-content/uploads/stackoverflow.png" width="100" height="100" />](http://stackoverflow.com/search?q=ngageoint "Stackoverflow")
+[<img src="http://lucasjamespersonaltraining.com/wp-content/uploads/2015/04/newscentral-exsees-logo.png" width="175" height="75" />](http://newscentral.exsees.com/item/afa081ac845a269e4b0f745efd5f57f9-7566ce7a7eeaee6d870c8accb6663bb8 "NewsCentral")
