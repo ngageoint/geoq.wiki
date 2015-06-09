@@ -70,7 +70,7 @@ Launched April 4th 2014.
 * 1. User focused and makes their job easier, faster, more accurate
 * 2. Rewards sharing and promotes tradecraft
 * 3. Enables work flow 
-* 4. Web browser based 
+* 4. Web browser based as a service
 * 5. Promotes agility/federated access
 * 6. Integrated on all domains and transportable
 * 7. Open/common standards
@@ -81,3 +81,4 @@ Launched April 4th 2014.
 * 12. OWF compatible
 * 13. Centralizes discovery
 * 14. Built for the cloud
+* 15. Follows a proven business model
