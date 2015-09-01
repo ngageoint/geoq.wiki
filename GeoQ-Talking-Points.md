@@ -57,6 +57,7 @@ Launched April 4th 2014.
 * [Civil Air Patrol Exercises](http://www.waaytv.com/appnews/civil-air-patrol-training-drill-in-fort-payne/article_251be234-ec62-11e4-8a34-cf65a8b687aa.html)
 * [Nepal Earthquake*](https://app03.ozone.nga.mil/geoq/geoq/projects/13)
 * [Data Source for Nepal](http://nga.maps.arcgis.com/home/)
+* [Saipan - Typhoon Soudelor (Aug. 2015)](https://raw.githubusercontent.com/wiki/ngageoint/geoq/images/Saipan_Northern_Marianas_Super_Typhoon_Soudelor_August_10_2015.jpg)
 
 **The Way Forward:**
 * Integration with open source tools and crowds
