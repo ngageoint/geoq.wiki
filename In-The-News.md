@@ -2,6 +2,7 @@
 <img src="https://raw.githubusercontent.com/wiki/ngageoint/geoq/images/GeoQ-Logo.png" width="150" height="150" />
 # [GeoQ](https://raw.githubusercontent.com/wiki/ngageoint/geoq/doc/Combined%20GitHub%20GeoQ%20Fact%20Sheetrdb%20WITH%20PUB%20REL.docx) on GitHub - In The News
 ***
+[<img src="http://cdn.nextgov.com/media/img/upload/2015/08/06/Post_header/nextgov-large.jpg" width="200" height="100" />](http://www.nextgov.com/technology-news/2015/08/2015-bold-award-finalists/118831/ "Next Gov Bold Award")
 [<img src="http://eijournal.com/newsite/wp-content/uploads/2011/08/USGIF.jpg" width="100" height="100" />](http://trajectorymagazine.com/defense-intelligence/item/1955-a-new-wave-of-innovation.html "USGIF Trajectory Magazine")
 [<img src="http://cdn2.btrstatic.com/pics/hostpics/thumbs/8f08d5fd-f8d3-4364-a829-39c47e172de8_t_128.jpg" width="100" height="100" />](http://trajectorymagazine.com/got-geoint/item/1946-podcast-geo-huntsville-nga.html "Blog Talk Radio")
 [<img src="https://pbs.twimg.com/profile_images/3379693153/1008914c0ae75c9efb5f9c0161fce9a2_400x400.png" width="100" height="100" />](http://www.reuters.com/article/2015/05/22/us-usa-military-nga-idUSKBN0O72JE20150522 "Reuters")
@@ -15,7 +16,7 @@
 [<img src="http://fcw.com/design/gig/fcw/2012/img/fcw-logo.png" width="200" height="100" />](http://fcw.com/Articles/2014/03/17/Why-maps-matter.aspx?Page=2/ "Federal Computer Week")
 [<img src="http://library.ustda.gov/images/FNRlogo.jpg" width="100" height="100" />](http://www.federalnewsradio.com/476/3594664/Saving-lives-one-mobile-app-at-a-time "Federal News Radio")
 [<img src="http://twimgs.com/infoweek/green/020810/IW_Government.gif" width="200" height="75" />](http://www.informationweek.com/government/mobile-and-wireless/white-house-showcases-disaster-response-tools/d/d-id/1297765 "Information Week")
-[<img src="http://static1.businessinsider.com/assets/images/us/logos/logo-bi-print.png" width="200" height="75" />](http://www.businessinsider.com/r-intelligence-agency-opening-up-to-a-changing-world-2015-5 "Business Insider")
+[<img src="http://static3.businessinsider.com/image/544e9ea56bb3f7554c911e8d-480/bilogo-185f7c-on-white.png" width="200" height="100" />](http://www.businessinsider.com/r-intelligence-agency-opening-up-to-a-changing-world-2015-5 "Business Insider")
 [<img src="https://pbs.twimg.com/profile_images/565993465809354752/2bfuKNsm_400x400.png" width="100" height="100" />](https://www.nga.mil/MediaRoom/LeadingStories/Pages/GitHubGovernmentEvangelistvisitsNGA.aspx "NGA.mil")
 [<img src="https://media.licdn.com/media/AAEAAQAAAAAAAALZAAAAJDQ2MmIxY2IyLWU5M2QtNDI3MC04OTEzLTZiOWFhZTllY2NmYg.png" width="200" height="75" />](http://archive.federaltimes.com/article/20140703/FEDIT/307030010/NGA-taps-crowd-improve-disaster-response "Federal Times")
 [<img src="http://static.tumblr.com/w03chid/Q2zlw8jsa/logo-website.png" width="200" height="75" />](http://http://fedscoop.com/agencies-showcase-disaster-tech-white-house-demo-day/ "Fedscoop")
@@ -27,9 +28,9 @@
 [<img src="https://pbs.twimg.com/profile_images/378800000655903527/0f7efa63cc7b693ee10076784dd5a075_400x400.png" width="125" height="100" />](https://actiac.org/custom-links/10005/54950/62288 "ACT-IAC")
 [<img src="http://m.c.lnkd.licdn.com/media/p/8/005/056/1b3/13ad30e.png" width="125" height="100" />](http://www.fiercegovernmentit.com/story/nga-releases-open-source-code-github/2014-04-07 "Fierce Government IT")
 [<img src="http://media.directionsmedia.net/directionsmag/channels/pressreleases/dm-LOGO-320_2.jpg" width="125" height="100" />](http://www.directionsmag.com/pressreleases/nga-joins-github-offers-code-to-help-disaster-response/394293 "Directions Magazine")
-[<img src="https://pbs.twimg.com/profile_images/597788018548740097/bJIa20b2.jpg" width="100" height="100" />](http://www.worldbank.org/en/events/2014/08/06/landconference2015#4 "World Bank")
+[<img src="https://pbs.twimg.com/profile_images/467312164873592832/6kwzJPbz_400x400.png" width="100" height="100" />](http://www.worldbank.org/en/events/2014/08/06/landconference2015#4 "World Bank")
 [<img src="http://cdn2.hubspot.net/hub/392646/file-1455323070-jpg/images/Events/Mobile_Marketer.jpg" width="100" height="100" />](http://www.mobilemarketer.com/cms/news/social-networks/17027.html "Mobile Marketer")
-[<img src="http://www.afcea.org/images/LOGO_Geospatial_Intelligence_Forum150x300_000.gif" width="175" height="100" />](http://www.kmimediagroup.com/geospatial-intelligence-forum/424-articles-gif/q-a-letitia-a-long/5066-q-a-letitia-a-long "Geospatial Intelligence Forum")
+[<img src="https://pbs.twimg.com/profile_images/478929675561873408/G6SiZUh__400x400.png" width="100" height="100" />](http://www.kmimediagroup.com/geospatial-intelligence-forum/424-articles-gif/q-a-letitia-a-long/5066-q-a-letitia-a-long "Geospatial Intelligence Forum")
 [<img src="https://www.aspirations.org/sites/all/themes/aspirations/logo.png" width="100" height="75" />](https://www.aspirations.org/blog/white-house-safety-datapalooza "Aspirations.org")
 [<img src="http://sesda3.com/wp-content/uploads/2009/03/eij.gif" width="75" height="100" />](http://eijournal.com/print/column/nga-responds-to-colorado-floods "Earth Imaging Journal")
 [<img src="http://www.fluentu.com/blog/english/wp-content/uploads/sites/4/2015/04/practice-english-online.png" width="100" height="100" />](https://twitter.com/search?q=nga%20%20geoq&src=typd "Twitter")
