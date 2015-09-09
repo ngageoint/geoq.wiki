@@ -2,7 +2,7 @@
 <img src="https://raw.githubusercontent.com/wiki/ngageoint/geoq/images/GeoQ-Logo.png" width="150" height="150" />
 # [GeoQ](https://raw.githubusercontent.com/wiki/ngageoint/geoq/doc/Combined%20GitHub%20GeoQ%20Fact%20Sheetrdb%20WITH%20PUB%20REL.docx) on GitHub - In The News
 ***
-[<img src="http://cdn.nextgov.com/media/img/upload/2015/08/06/Post_header/nextgov-large.jpg" width="200" height="100" />](http://www.nextgov.com/technology-news/2015/08/2015-bold-award-finalists/118831/ "Next Gov Bold Award")
+[<img src="http://cdn.nextgov.com/media/img/upload/2015/08/06/Post_header/nextgov-large.jpg" width="200" height="100" />](https://raw.githubusercontent.com/wiki/ngageoint/geoq/images/2015%20Bold%20Award%20Finalists%20-%20Google%20Slides.png "Next Gov Bold Award")
 [<img src="https://www.whitehouse.gov/sites/default/files/image/pif-logo_0.jpg" width="100" height="100" />](https://www.whitehouse.gov/the-press-office/2015/08/17/fact-sheet-president-obama-signs-executive-order-making-presidential "White House")
 [<img src="http://eijournal.com/newsite/wp-content/uploads/2011/08/USGIF.jpg" width="100" height="100" />](http://trajectorymagazine.com/defense-intelligence/item/1955-a-new-wave-of-innovation.html "USGIF Trajectory Magazine")
 [<img src="http://cdn2.btrstatic.com/pics/hostpics/thumbs/8f08d5fd-f8d3-4364-a829-39c47e172de8_t_128.jpg" width="100" height="100" />](http://trajectorymagazine.com/got-geoint/item/1946-podcast-geo-huntsville-nga.html "Blog Talk Radio")
