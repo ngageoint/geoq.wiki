@@ -9,7 +9,6 @@
 [<img src="https://pbs.twimg.com/profile_images/3379693153/1008914c0ae75c9efb5f9c0161fce9a2_400x400.png" width="100" height="100" />](http://www.reuters.com/article/2015/05/22/us-usa-military-nga-idUSKBN0O72JE20150522 "Reuters")
 [<img src="https://pbs.twimg.com/profile_images/508960761826131968/LnvhR8ED_400x400.png" width="100" height="100" />](http://security.blogs.cnn.com/?s=nga+tornado "CNN")
 [<img src="https://yt3.ggpht.com/-vZfPtqj_Tts/AAAAAAAAAAI/AAAAAAAAAAA/SGAhrnB5ozo/s88-c-k-no/photo.jpg" width="100" height="100" />](https://www.youtube.com/watch?v=DE9VMGzgmnE "HOT Summit")
-
 [<img src="https://www.whitehouse.gov/profiles/forall/modules/custom/gov_whitehouse_www/images/icons/wh_logo_seal.png" width="150" height="100" />](https://www.youtube.com/watch?v=X8eiXjbhfOc#t=26m13s "White House")
 [<img src="http://is3.mzstatic.com/image/pf/us/r30/Podcasts7/v4/8b/bb/26/8bbb26af-f5ec-0bda-43e1-fc8995d2dfa5/mza_7950423272872876564.600x600-75.jpg" width="100" height="100" />](https://soundcloud.com/nga_geoint/episode-2-ben-balter "GeoInteresting")
 [<img src="http://www.shermanreport.com/wp-content/uploads/2013/08/Forbes-logo.jpg" width="200" height="100" />](http://www.forbes.com/sites/federicoguerrini/2014/12/29/the-white-house-strategy-to-improve-disaster-resilience-unlock-data-and-challenge-innovators-to-make-the-most-out-of-them/ "Forbes")
