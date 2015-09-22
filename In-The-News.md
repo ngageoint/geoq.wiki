@@ -2,6 +2,7 @@
 <img src="https://raw.githubusercontent.com/wiki/ngageoint/geoq/images/GeoQ-Logo.png" width="150" height="150" />
 # [GeoQ](https://raw.githubusercontent.com/wiki/ngageoint/geoq/doc/Combined%20GitHub%20GeoQ%20Fact%20Sheetrdb%20WITH%20PUB%20REL.docx) on GitHub - In The News
 ***
+[<img src="https://pbs.twimg.com/profile_images/450723125450133505/8bd9b1lU_400x400.png" width="110" height="110" />](http://www.nextgov.com/big-data/2015/09/video-spy-agencys-open-source-tool-helps-first-responders-save-lives/121565/ "Next Gov")
 [<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRRvW-6W2nrqn6VbWlDEE7mm0pN5vXKU2plbGB9lUc9Zvtfj-zk" width="110" height="110" />](https://www.youtube.com/watch?v=HL_2CuoGz1w "GeoQ Video")
 [<img src="http://cdn.nextgov.com/media/img/upload/2015/08/06/Post_header/nextgov-large.jpg" width="200" height="100" />](http://www.nextgov.com/cio-briefing/2015/09/2015-bold-awards-recognize-government-innovators/120584/ "Next Gov Bold Award")
 [<img src="https://www.whitehouse.gov/sites/default/files/image/pif-logo_0.jpg" width="100" height="100" />](https://www.whitehouse.gov/the-press-office/2015/08/17/fact-sheet-president-obama-signs-executive-order-making-presidential "White House")
