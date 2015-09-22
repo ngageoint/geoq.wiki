@@ -50,7 +50,7 @@
 [<img src="https://pbs.twimg.com/profile_images/525356670382133248/muq55HrN.png" width="100" height="100" />](https://www.data.gov/disasters/earthquakes/ "Data.Gov")
 [<img src="http://humanfly.wpengine.com/wp-content/uploads/2013/03/NGA-Pathfinder-Banner.png" width="200" height="75" />](https://www1.nga.mil/MEDIAROOM/PRESSRELEASES/Pages/2014-06.aspx "Pathfinder")
 [<img src="http://www.cartologic.com/cartoview/static/cartoview/img/cartoview-logo.png" width="200" height="75" />](http://www.cartologic.com/cartoview/apps/geoq/ "CartoView")
-[<img src="https://fbcdn-profile-a.akamaihd.net/hprofile-ak-xaf1/v/t1.0-1/c3.0.159.159/38288_443818914133_6802075_n.jpg?oh=b2b97d353b8d7d5ce4cb769a63d72ce4&oe=560945DA&__gda__=1442581175_2603873262ff9c19176b3888e5973a2a" width="100" height="100" />](http://www.earthprotect.com/index.php/blogs/entry/2520-some-useful-disaster-preparedness-apps/ "Earth Protect")
+[<img src="https://pbs.twimg.com/profile_images/999770941/Screen_shot_2010-06-16_at_6.15.43_PM_400x400.png" width="100" height="100" />](http://www.earthprotect.com/index.php/blogs/entry/2520-some-useful-disaster-preparedness-apps/ "Earth Protect")
 [<img src="https://pbs.twimg.com/profile_images/559038877143273474/QYI7Qq89_400x400.jpeg" width="100" height="100" />](http://www.emsworld.com/article/11625179/new-technologies-for-emergency-agencies "EMS World")
 [<img src="https://pbs.twimg.com/profile_images/555630828131061760/F9FPZ5iB_400x400.png" width="100" height="100" />](https://www.mapillary.com/integrations.html "Mapillary")
 [<img src="http://www.flcsoutheast.org/img/newslinklogo.png" width="175" height="100" />](http://newslink.federallabs.org/2014/11/05/nga-publishes-gamification-software-to-github/ "News Link")
