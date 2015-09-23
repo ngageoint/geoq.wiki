@@ -52,6 +52,22 @@ Launched April 4th 2014.
 * Collaborate and coordinate with others in real-time
 * Transcend legal and policy hurdles
 
+**Our Strategic Engineering Guidance:** (If you don't know where you are going any path will get you there.)
+* 1. User focused and makes their job easier, faster, more accurate
+* 2. Rewards sharing and promotes tradecraft
+* 3. Enables work flow 
+* 4. Web browser based as a service
+* 5. Promotes agility/federated access
+* 6. Integrated on all domains and transportable
+* 7. Open/common standards
+* 8. Open source
+* 9. Handheld compatible
+* 10. WWW accessible
+* 11. Supports disconnected operations
+* 12. Centralizes discovery
+* 13. Built for the cloud
+* 14. Follows a proven business model
+
 **Consequence:** 
 * [Moore, Oklahoma](https://www.fema.gov/blog/2013-06-07/big-picture-role-mapping-assessing-disaster-damages) (Helicopter news footage, Real-time, East, West, Home collaboration, Assessment was >90% complete and accurate before first traditional image, clean topology, gamification)
 * [Colorado Floods](https://www.google.com/imgres?imgurl=http%3A%2F%2Fi.huffpost.com%2Fgadgets%2Fslideshows%2F316757%2Fslide_316757_2945319_small.jpg&imgrefurl=http%3A%2F%2Fwww.huffingtonpost.com%2F2013%2F09%2F13%2Fcolorado-flood-videos_n_3921188.html&docid=WHZhk60Fq-g-CM&tbnid=VdhNOq6Jp3QQHM%3A&w=275&h=182&ei=xsxEVZu5BIGvggTa5YDQCw&ved=0CAIQxiAwAA&iact=c)
@@ -68,19 +84,3 @@ Launched April 4th 2014.
 * Further discussions on workflow and lessons learned
 
 **What's Next:** Temporal Analysis, Geo?, GeoSwarm, GeoGig and Open Source Stack, GitHub Auction, Harvester ...
-
-**Our Strategic Engineering Guidance:** (If you don't know where you are going any path will get you there.)
-* 1. User focused and makes their job easier, faster, more accurate
-* 2. Rewards sharing and promotes tradecraft
-* 3. Enables work flow 
-* 4. Web browser based as a service
-* 5. Promotes agility/federated access
-* 6. Integrated on all domains and transportable
-* 7. Open/common standards
-* 8. Open source
-* 9. Handheld compatible
-* 10. WWW accessible
-* 11. Supports disconnected operations
-* 12. Centralizes discovery
-* 13. Built for the cloud
-* 14. Follows a proven business model
