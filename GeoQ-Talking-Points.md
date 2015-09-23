@@ -39,6 +39,7 @@ Launched April 4th 2014.
 * [Timeline](http://geo-events.org/incidents/2/geo-huntsville-blueprint-for-safety-bfs-pilot/#)
 * [Project, job and work cell status*](https://app03.ozone.nga.mil/geoq/geoq/jobs/48/)
 * [Dynamic and static reporting*](https://app03.ozone.nga.mil/geoq/geoq/jobs/metrics/48) of resources and response
+* Measurement of service availability, availability, Access, SLA's 
 
 [**Gamification:**](http://54.89.91.115/projects/) Engage the work force and incentivize quality
 * Promote quality and quantify tradecraft with [points and badges](https://raw.githubusercontent.com/wiki/ngageoint/geoq/images/Slide4.png)
