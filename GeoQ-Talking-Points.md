@@ -9,6 +9,7 @@ Launched April 4th 2014.
 * [GeoQ is in the top 10 government repositories on GitHub](https://github.com/showcases/government)
 * GeoQ Telecon
 * [GeoQ GitHub Map](http://jrvis.com/red-dwarf/?user=ngageoint&repo=geoq)
+* POTUS Brief (not bad for no funding)
 
 **Participating and Partnering on the WWW:** 
 * [White House Fellows](https://www.whitehouse.gov/innovationfellows/projects), [FEMA](https://www.fema.gov/blog/2013-06-07/big-picture-role-mapping-assessing-disaster-damages), [Geo Huntsville](https://github.com/ngageoint/geoq/wiki/Geo-Huntsville), [Civil Air Patrol](http://www.waaytv.com/appnews/civil-air-patrol-training-drill-in-fort-payne/article_251be234-ec62-11e4-8a34-cf65a8b687aa.html), [NPLI](http://npli.sph.harvard.edu/), universities, industry [(Fulcrum](http://youtu.be/-ea88Gqkqrg), [Mapillary)](https://www.mapillary.com/integrations.html), private citizens, and others. 
@@ -43,7 +44,7 @@ Launched April 4th 2014.
 * Promote quality and quantify tradecraft with [points and badges](https://raw.githubusercontent.com/wiki/ngageoint/geoq/images/Slide4.png)
 * Supports standardized web training (EdX)
 
-**Feedback:** [Non-biased testing and evaluation](https://github.com/ngageoint/geoq/issues)
+**Feedback:** [Non-biased testing and evaluation](https://github.com/ngageoint/geoq/issues) Fail Fast!!!
 
 **Change the Geoint Collaboration Model:** (fishing poles)
 * Teaching others to take the lead and manage events (federation of workload)
@@ -67,7 +68,7 @@ Launched April 4th 2014.
 
 **What's Next:** Temporal Analysis, Geo?, GeoSwarm, GeoGig and Open Source Stack, GitHub Auction, Harvester ...
 
-**Our Strategic Guidance:** (If you don't know where you are going any path will get you there.)
+**Our Strategic Engineering Guidance:** (If you don't know where you are going any path will get you there.)
 * 1. User focused and makes their job easier, faster, more accurate
 * 2. Rewards sharing and promotes tradecraft
 * 3. Enables work flow 
@@ -79,7 +80,6 @@ Launched April 4th 2014.
 * 9. Handheld compatible
 * 10. WWW accessible
 * 11. Supports disconnected operations
-* 12. OWF compatible
-* 13. Centralizes discovery
-* 14. Built for the cloud
-* 15. Follows a proven business model
+* 12. Centralizes discovery
+* 13. Built for the cloud
+* 14. Follows a proven business model
