@@ -2,13 +2,16 @@
 <img src="https://raw.githubusercontent.com/wiki/ngageoint/geoq/images/GeoQ-Logo.png" width="150" height="150" />
 # [GeoQ](https://raw.githubusercontent.com/wiki/ngageoint/geoq/doc/Combined%20GitHub%20GeoQ%20Fact%20Sheetrdb%20WITH%20PUB%20REL.docx) on GitHub - What are we accomplishing so far?
 Launched April 4th 2014. 
+
+Open Engineering for Data, Applications, Interfaces, Measurement and more
 ***
 **Transparency:** Engaging all levels of government, industry, academia, and others through understanding, ideas, insight and lessons learned.
 * [Crisis Support GitHub Repositories:](https://github.com/ngageoint) [GeoQ](https://github.com/ngageoint/geoq), [GeoEvents](https://github.com/ngageoint/geoevents), [RFI Generator](https://github.com/ngageoint/rfi-generator),  [Gamification Server](https://github.com/ngageoint/gamification-server), [3 - Chef Installers](https://github.com/ngageoint)
-* [CNN Video](http://security.blogs.cnn.com/?s=nga+tornado), [White House Briefing](https://www.youtube.com/watch?v=X8eiXjbhfOc#t=26m13s), [Forbes](http://www.forbes.com/sites/federicoguerrini/2014/12/29/the-white-house-strategy-to-improve-disaster-resilience-unlock-data-and-challenge-innovators-to-make-the-most-out-of-them/), [Washington Post](http://www.washingtonpost.com/business/on-it/white-house-hosts-forum-to-discuss-open-data-and-public-safety/2014/01/17/ec7616ba-7d46-11e3-93c1-0e888170b723_story.html), [World Bank](http://www.worldbank.org/en/events/2014/08/06/landconference2015#4), [Humanitarian Open Street Map Team (HOT) Summit 2015](http://summit.hotosm.org/program/), GEOINT Symposium [2014](http://geointv.com/archive/geoint-2013-keynote-letitia-a-long/) _(40:40)_, 2015, [GeoEnergy Summit](https://twitter.com/joefrancica/status/532553242484670464), [Top 30 Finalists for Igniting Innovation 2014](https://actiac.org/custom-links/10005/54950/62288) and [many other articles](https://github.com/ngageoint/geoq/wiki/In-The-News)
+* [In The News](https://github.com/ngageoint/geoq/wiki/In-The-News), [CNN Video](http://security.blogs.cnn.com/?s=nga+tornado), [White House Briefing](https://www.youtube.com/watch?v=X8eiXjbhfOc#t=26m13s), [Forbes](http://www.forbes.com/sites/federicoguerrini/2014/12/29/the-white-house-strategy-to-improve-disaster-resilience-unlock-data-and-challenge-innovators-to-make-the-most-out-of-them/), [Washington Post](http://www.washingtonpost.com/business/on-it/white-house-hosts-forum-to-discuss-open-data-and-public-safety/2014/01/17/ec7616ba-7d46-11e3-93c1-0e888170b723_story.html), [World Bank](http://www.worldbank.org/en/events/2014/08/06/landconference2015#4), [Humanitarian Open Street Map Team (HOT) Summit 2015](http://summit.hotosm.org/program/), GEOINT Symposium [2014](http://geointv.com/archive/geoint-2013-keynote-letitia-a-long/) _(40:40)_, 2015, [GeoEnergy Summit](https://twitter.com/joefrancica/status/532553242484670464), [Top 30 Finalists for Igniting Innovation 2014](https://actiac.org/custom-links/10005/54950/62288) and [many other articles](https://github.com/ngageoint/geoq/wiki/In-The-News)
 * [GeoQ is in the top 10 government repositories on GitHub](https://github.com/showcases/government)
 * GeoQ Telecon
 * [GeoQ GitHub Map](http://jrvis.com/red-dwarf/?user=ngageoint&repo=geoq)
+* POTUS Brief (not bad for no funding)
 
 **Participating and Partnering on the WWW:** 
 * [White House Fellows](https://www.whitehouse.gov/innovationfellows/projects), [FEMA](https://www.fema.gov/blog/2013-06-07/big-picture-role-mapping-assessing-disaster-damages), [Geo Huntsville](https://github.com/ngageoint/geoq/wiki/Geo-Huntsville), [Civil Air Patrol](http://www.waaytv.com/appnews/civil-air-patrol-training-drill-in-fort-payne/article_251be234-ec62-11e4-8a34-cf65a8b687aa.html), [NPLI](http://npli.sph.harvard.edu/), universities, industry [(Fulcrum](http://youtu.be/-ea88Gqkqrg), [Mapillary)](https://www.mapillary.com/integrations.html), private citizens, and others. 
@@ -38,17 +41,34 @@ Launched April 4th 2014.
 * [Timeline](http://geo-events.org/incidents/2/geo-huntsville-blueprint-for-safety-bfs-pilot/#)
 * [Project, job and work cell status*](https://app03.ozone.nga.mil/geoq/geoq/jobs/48/)
 * [Dynamic and static reporting*](https://app03.ozone.nga.mil/geoq/geoq/jobs/metrics/48) of resources and response
+* Measurement of services: Availability, Access, SLA's 
 
 [**Gamification:**](http://54.89.91.115/projects/) Engage the work force and incentivize quality
 * Promote quality and quantify tradecraft with [points and badges](https://raw.githubusercontent.com/wiki/ngageoint/geoq/images/Slide4.png)
 * Supports standardized web training (EdX)
 
-**Feedback:** [Non-biased testing and evaluation](https://github.com/ngageoint/geoq/issues)
+**Feedback:** [Non-biased testing and evaluation](https://github.com/ngageoint/geoq/issues) Fail Fast!!!
 
 **Change the Geoint Collaboration Model:** (fishing poles)
 * Teaching others to take the lead and manage events (federation of workload)
 * Collaborate and coordinate with others in real-time
 * Transcend legal and policy hurdles
+
+**Our Strategic Engineering Guidance:** (If you don't know where you are going any path will get you there.)
+* 1. User focused and makes their job easier, faster, more accurate
+* 2. Rewards sharing and promotes tradecraft
+* 3. Enables work flow 
+* 4. Web browser based as a service
+* 5. Promotes agility/federated access
+* 6. Integrated on all domains and transportable
+* 7. Open/common standards
+* 8. Open source
+* 9. Handheld compatible
+* 10. WWW accessible
+* 11. Supports disconnected operations
+* 12. Centralizes discovery
+* 13. Built for the cloud
+* 14. Follows a proven business model
 
 **Consequence:** 
 * [Moore, Oklahoma](https://www.fema.gov/blog/2013-06-07/big-picture-role-mapping-assessing-disaster-damages) (Helicopter news footage, Real-time, East, West, Home collaboration, Assessment was >90% complete and accurate before first traditional image, clean topology, gamification)
@@ -66,20 +86,3 @@ Launched April 4th 2014.
 * Further discussions on workflow and lessons learned
 
 **What's Next:** Temporal Analysis, Geo?, GeoSwarm, GeoGig and Open Source Stack, GitHub Auction, Harvester ...
-
-**Our Strategic Guidance:** (If you don't know where you are going any path will get you there.)
-* 1. User focused and makes their job easier, faster, more accurate
-* 2. Rewards sharing and promotes tradecraft
-* 3. Enables work flow 
-* 4. Web browser based as a service
-* 5. Promotes agility/federated access
-* 6. Integrated on all domains and transportable
-* 7. Open/common standards
-* 8. Open source
-* 9. Handheld compatible
-* 10. WWW accessible
-* 11. Supports disconnected operations
-* 12. OWF compatible
-* 13. Centralizes discovery
-* 14. Built for the cloud
-* 15. Follows a proven business model
