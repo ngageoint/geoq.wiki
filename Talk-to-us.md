@@ -13,3 +13,6 @@ Tacoma, WA 98402
 253.552.1682 Office
 253.302.1287 Cell
 tcarlson@usgs.gov
+
+Thanks Tom, We will contact you and set up a meeting to discuss.
+Ray
