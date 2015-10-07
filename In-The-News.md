@@ -54,6 +54,8 @@
 [<img src="http://humanfly.wpengine.com/wp-content/uploads/2013/03/NGA-Pathfinder-Banner.png" width="200" height="75" />](https://www1.nga.mil/MEDIAROOM/PRESSRELEASES/Pages/2014-06.aspx "Pathfinder")
 [<img src="http://www.cartologic.com/cartoview/static/cartoview/img/cartoview-logo.png" width="200" height="75" />](http://www.cartologic.com/cartoview/apps/geoq/ "CartoView")
 [<img src="https://pbs.twimg.com/profile_images/999770941/Screen_shot_2010-06-16_at_6.15.43_PM_400x400.png" width="100" height="100" />](http://www.earthprotect.com/index.php/blogs/entry/2520-some-useful-disaster-preparedness-apps/ "Earth Protect")
+[<img src="http://geointworld.net/images/geo_intellelogo.jpg" width="100" height="100" />](http://geointworld.net/NewsDetails?Id=30043&Act=View&title=NGA-Publishes-Gamification-Software-to-GitHub/ "GeoIntWorld")
+[<img src="https://pbs.twimg.com/profile_images/603296023910354944/XXJazTH3_400x400.png" width="100" height="100" />](http://recode.net/2014/07/29/at-white-house-natural-disaster-day-new-apps-to-help-recovery/ "re/code")
 [<img src="https://pbs.twimg.com/profile_images/559038877143273474/QYI7Qq89_400x400.jpeg" width="100" height="100" />](http://www.emsworld.com/article/11625179/new-technologies-for-emergency-agencies "EMS World")
 [<img src="https://pbs.twimg.com/profile_images/555630828131061760/F9FPZ5iB_400x400.png" width="100" height="100" />](https://www.mapillary.com/integrations.html "Mapillary")
 [<img src="http://www.flcsoutheast.org/img/newslinklogo.png" width="175" height="100" />](http://newslink.federallabs.org/2014/11/05/nga-publishes-gamification-software-to-github/ "News Link")
