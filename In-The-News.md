@@ -2,7 +2,7 @@
 <img src="https://raw.githubusercontent.com/wiki/ngageoint/geoq/images/GeoQ-Logo.png" width="150" height="150" />
 # [GeoQ](https://raw.githubusercontent.com/wiki/ngageoint/geoq/doc/Combined%20GitHub%20GeoQ%20Fact%20Sheetrdb%20WITH%20PUB%20REL.docx) on GitHub - In The News
 ***
-[<img src="https://www.bloomnation.com/media/pressroom/Nextgov.jpg" width="100" height="100" />](https://raw.githubusercontent.com/wiki/ngageoint/geoq/images/IEEE-BigData-2015.pdf "Next Gov")
+[<img src="https://www.bloomnation.com/media/pressroom/Nextgov.jpg" width="175" height="75" />](https://raw.githubusercontent.com/wiki/ngageoint/geoq/images/IEEE-BigData-2015.pdf "Next Gov")
 [<img src="https://sp.yimg.com/xj/th?id=OIP.M9e8a9e350ea932741446078055767f44o0&pid=15.1&P=0&w=300&h=300" width="100" height="100" />](http://www.nextgov.com/emerging-tech/2015/09/q-and-a-ray-bauer-how-games-are-changing-disaster-response/122333/ "USC IEEE")
 [<img src="https://pbs.twimg.com/profile_images/450723125450133505/8bd9b1lU_400x400.png" width="100" height="100" />](http://www.nextgov.com/big-data/2015/09/video-spy-agencys-open-source-tool-helps-first-responders-save-lives/121565/ "Next Gov")
 [<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRRvW-6W2nrqn6VbWlDEE7mm0pN5vXKU2plbGB9lUc9Zvtfj-zk" width="110" height="110" />](https://www.youtube.com/watch?v=HL_2CuoGz1w "GeoQ Video")
