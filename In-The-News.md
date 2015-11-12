@@ -2,10 +2,8 @@
 <img src="https://raw.githubusercontent.com/wiki/ngageoint/geoq/images/GeoQ-Logo.png" width="150" height="150" />
 # [GeoQ](https://raw.githubusercontent.com/wiki/ngageoint/geoq/doc/Combined%20GitHub%20GeoQ%20Fact%20Sheetrdb%20WITH%20PUB%20REL.docx) on GitHub - In The News
 ***
-[<img src="https://pbs.twimg.com/profile_images/378800000082684764/8262b4998795dc7168ad6d6012870916_400x400.png" width="100" height="100" />](www.planethunters.org
-http://www.gamification.co/2015/11/11/geoq-game-based-training-tool-for-first-responders/
- width="100" height="100" />] "Gamification Co")
-[<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/Seal_of_the_President_of_the_United_States.svg/110px-Seal_of_the_President_of_the_United_States.svg.png" width="100" height="100" />](http://www.scoopnest.com/user/CBS12/603963890519691264 width="100" height="100" />] "NGA Director Briefs POTUS (GeoQ)")
+[<img src="https://pbs.twimg.com/profile_images/378800000082684764/8262b4998795dc7168ad6d6012870916_400x400.png" width="100" height="100" />](http://www.gamification.co/2015/11/11/geoq-game-based-training-tool-for-first-responders "Gamification Co")
+[<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/Seal_of_the_President_of_the_United_States.svg/110px-Seal_of_the_President_of_the_United_States.svg.png" width="100" height="100" />](http://www.scoopnest.com/user/CBS12/603963890519691264 "NGA Director Brief to POTUS (GeoQ)")
 [<img src="https://sp.yimg.com/xj/th?id=OIP.M9e8a9e350ea932741446078055767f44o0&pid=15.1&P=0&w=300&h=300" width="100" height="100" />](https://raw.githubusercontent.com/wiki/ngageoint/geoq/images/IEEE-BigData-2015.pdf "USC IEEE Paper")
 [<img src="https://pbs.twimg.com/profile_images/450723125450133505/8bd9b1lU_400x400.png" width="100" height="100" />](http://www.nextgov.com/big-data/2015/09/video-spy-agencys-open-source-tool-helps-first-responders-save-lives/121565/ "Next Gov")
 [<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRRvW-6W2nrqn6VbWlDEE7mm0pN5vXKU2plbGB9lUc9Zvtfj-zk" width="110" height="110" />](https://www.youtube.com/watch?v=HL_2CuoGz1w "GeoQ Video")
