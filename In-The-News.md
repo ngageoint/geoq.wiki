@@ -61,6 +61,8 @@
 [<img src="https://pbs.twimg.com/profile_images/603296023910354944/XXJazTH3_400x400.png" width="100" height="100" />](http://recode.net/2014/07/29/at-white-house-natural-disaster-day-new-apps-to-help-recovery/ "re/code")
 [<img src="https://pbs.twimg.com/profile_images/559038877143273474/QYI7Qq89_400x400.jpeg" width="100" height="100" />](http://www.emsworld.com/article/11625179/new-technologies-for-emergency-agencies "EMS World")
 [<img src="https://pbs.twimg.com/profile_images/555630828131061760/F9FPZ5iB_400x400.png" width="100" height="100" />](https://www.mapillary.com/integrations.html "Mapillary")
+[<img src="http://173.254.103.99/~darkblad/wp-content/uploads/2014/02/DarkBladeLogo_300.png" width="125" height="75" />](http://darkbladesystems.com/nga-taps-crowd-to-improve-disaster-response/ "Dark Blade Systems")
+[<img src="http://gadgets.ndtv.com/images/ndtvgadgetlogo.png" width="125" height="75" />](http://gadgets.ndtv.com/internet/news/us-national-geospatial-intelligence-agency-opening-up-to-a-changing-world-695542 "gadgets.ndtv.com")
 [<img src="http://www.flcsoutheast.org/img/newslinklogo.png" width="175" height="100" />](http://newslink.federallabs.org/2014/11/05/nga-publishes-gamification-software-to-github/ "News Link")
 [<img src="https://sensorsandsystems.com/images/logo.png" width="175" height="100" />](https://sensorsandsystems.com/news/top-stories/corporate-news/35095-nga-publishes-gamification-software-to-github.html "Sensor and Systems")
 [<img src="https://pbs.twimg.com/profile_images/3157254004/d988305fdd810f1b722b679121cfc1e3_400x400.png" width="100" height="100" />](http://www.kmimediagroup.com/component/k2/424-articles-gif/q-a-letitia-a-long "KMI Media Group")
