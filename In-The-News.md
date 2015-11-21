@@ -1,6 +1,8 @@
 
 <img src="https://raw.githubusercontent.com/wiki/ngageoint/geoq/images/GeoQ-Logo.png" width="150" height="150" />
 # [GeoQ](https://raw.githubusercontent.com/wiki/ngageoint/geoq/doc/Combined%20GitHub%20GeoQ%20Fact%20Sheetrdb%20WITH%20PUB%20REL.docx) on GitHub - In The News
+###### 72 Articles                                                        
+######Last updated: 11/20/15
 ***
 [<img src="https://pbs.twimg.com/profile_images/378800000082684764/8262b4998795dc7168ad6d6012870916_400x400.png" width="100" height="100" />](http://www.gamification.co/2015/11/11/geoq-game-based-training-tool-for-first-responders "Gamification Co")
 [<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/Seal_of_the_President_of_the_United_States.svg/110px-Seal_of_the_President_of_the_United_States.svg.png" width="100" height="100" />](http://www.scoopnest.com/user/CBS12/603963890519691264 "NGA Director Brief to POTUS (GeoQ)")
