@@ -5,6 +5,7 @@
 ###### Updated: 11/20/15
 ***
 [<img src="https://pbs.twimg.com/profile_images/378800000025266789/d7005c8fd2a3fffe51ed69d8d7f7c1c2_400x400.jpeg" width="100" height="100" />](http://federalnewsradio.com/agency-of-the-month-shows/2016/02/nat-wolpert-nga-provides-data-to-first-responders/ "Federal News Radio")
+[<img src="https://fs01.androidpit.info/a/d3/3b/mediaq-d33b08-w192.png" width="100" height="100" />](https://www.youtube.com/watch?v=2KV5N84ceIs "MediaQ USC")
 [<img src="https://pbs.twimg.com/profile_images/378800000082684764/8262b4998795dc7168ad6d6012870916_400x400.png" width="100" height="100" />](http://www.gamification.co/2015/11/11/geoq-game-based-training-tool-for-first-responders "Gamification Co")
 [<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/Seal_of_the_President_of_the_United_States.svg/110px-Seal_of_the_President_of_the_United_States.svg.png" width="100" height="100" />](http://www.scoopnest.com/user/CBS12/603963890519691264 "NGA Director Brief to POTUS (GeoQ)")
 [<img src="https://sp.yimg.com/xj/th?id=OIP.M9e8a9e350ea932741446078055767f44o0&pid=15.1&P=0&w=300&h=300" width="100" height="100" />](https://raw.githubusercontent.com/wiki/ngageoint/geoq/images/IEEE-BigData-2015.pdf "USC IEEE Paper")
