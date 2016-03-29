@@ -4,12 +4,13 @@
 ###### 72 Articles
 ###### Updated: 11/20/15
 ***
-[<img src="https://pbs.twimg.com/profile_images/378800000025266789/d7005c8fd2a3fffe51ed69d8d7f7c1c2_400x400.jpeg" width="100" height="100" />](http://federalnewsradio.com/agency-of-the-month-shows/2016/02/nat-wolpert-nga-provides-data-to-first-responders/ "Federal News Radio")
+[<img src="https://scontent-iad3-1.xx.fbcdn.net/hprofile-prn2/v/t1.0-1/p160x160/426143_10150637926082298_489628229_n.jpg?oh=8e5a76da9fd02c184647a64e3500472b&oe=5789C114" width="100" height="100" />](http://www.mitre.org/publications/project-stories/geoq-lets-the-whole-world-lend-a-hand-at-disaster-sites "Federal News Radio")
+[<img src="https://pbs.twimg.com/profile_images/378800000025266789/d7005c8fd2a3fffe51ed69d8d7f7c1c2_400x400.jpeg" width="100" height="100" />](http://federalnewsradio.com/agency-of-the-month-shows/2016/02/nat-wolpert-nga-provides-data-to-first-responders/ "MITRE")
 [<img src="https://fs01.androidpit.info/a/d3/3b/mediaq-d33b08-w192.png" width="100" height="100" />](https://www.youtube.com/watch?v=2KV5N84ceIs "MediaQ USC")
 [<img src="https://pbs.twimg.com/profile_images/378800000082684764/8262b4998795dc7168ad6d6012870916_400x400.png" width="100" height="100" />](http://www.gamification.co/2015/11/11/geoq-game-based-training-tool-for-first-responders "Gamification Co")
 [<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/Seal_of_the_President_of_the_United_States.svg/110px-Seal_of_the_President_of_the_United_States.svg.png" width="100" height="100" />](http://www.scoopnest.com/user/CBS12/603963890519691264 "NGA Director Brief to POTUS (GeoQ)")
 [<img src="https://sp.yimg.com/xj/th?id=OIP.M9e8a9e350ea932741446078055767f44o0&pid=15.1&P=0&w=300&h=300" width="100" height="100" />](https://raw.githubusercontent.com/wiki/ngageoint/geoq/images/IEEE-BigData-2015.pdf "USC IEEE Paper")
-[<img src="https://pbs.twimg.com/profile_images/450723125450133505/8bd9b1lU_400x400.png" width="100" height="100" />](http://www.nextgov.com/big-data/2015/09/video-spy-agencys-open-source-tool-helps-first-responders-save-lives/121565/ "Next Gov")
+[<img src="https://pbs.twimg.com/profile_images/709799900834205696/FwADFbJ2_400x400.jpg" width="100" height="100" />](http://www.nextgov.com/big-data/2015/09/video-spy-agencys-open-source-tool-helps-first-responders-save-lives/121565/ "Next Gov")
 [<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRRvW-6W2nrqn6VbWlDEE7mm0pN5vXKU2plbGB9lUc9Zvtfj-zk" width="110" height="110" />](https://www.youtube.com/watch?v=HL_2CuoGz1w "GeoQ Video")
 [<img src="http://cdn.nextgov.com/media/img/upload/2015/08/06/Post_header/nextgov-large.jpg" width="200" height="100" />](http://www.nextgov.com/cio-briefing/2015/09/2015-bold-awards-recognize-government-innovators/120584/ "Next Gov Bold Award")
 [<img src="https://www.whitehouse.gov/sites/default/files/image/pif-logo_0.jpg" width="100" height="100" />](https://www.whitehouse.gov/the-press-office/2015/08/17/fact-sheet-president-obama-signs-executive-order-making-presidential "White House")
