@@ -20,7 +20,7 @@ Open Engineering for Data, Applications, Interfaces, Measurement and more
     * Realtime collaboration with users, programmers and industry
     * Mentoring
     * [OPENSHIFT](https://geohackhsv.geopaas.io:8443/console/) Integration
-    * Internet Of Things Integration (IOT) 
+    * Internet Of Things Integration [(IOT)](http://geohuntsville.org/page/ogc-iot-pilot) 
  
 **Participating and Partnering on the WWW:** 
 * [White House Fellows](https://www.whitehouse.gov/innovationfellows/projects), [FEMA](https://www.fema.gov/blog/2013-06-07/big-picture-role-mapping-assessing-disaster-damages), [Geo Huntsville](https://github.com/ngageoint/geoq/wiki/Geo-Huntsville), [Civil Air Patrol](http://www.waaytv.com/appnews/civil-air-patrol-training-drill-in-fort-payne/article_251be234-ec62-11e4-8a34-cf65a8b687aa.html), [NPLI](http://npli.sph.harvard.edu/), universities, industry [(Fulcrum](http://youtu.be/-ea88Gqkqrg), [Mapillary)](https://www.mapillary.com/integrations.html), private citizens, and others. 
