@@ -32,7 +32,7 @@ Open Engineering for Data, Applications, Interfaces, Measurement and more
 * [Common and Structured Observations](https://raw.githubusercontent.com/wiki/ngageoint/geoq/images/Slide4.png)
 * Expose dynamic content in real-time to [GeoQ analysts](https://raw.githubusercontent.com/wiki/ngageoint/geoq/images/Slide5.png), [COPs*](https://app02.ozone.nga.mil/django/incidents/173/2015-nepal-earthquake/#), and products
 * Integrated QA/QC
-* Rapidly integrate traditional and [nontraditional](add drone)/evolving [data sources](https://raw.githubusercontent.com/wiki/ngageoint/geoq/images/Slide6.png) and services (data tsunami)
+* Rapidly integrate traditional and **[nontraditional](https://raw.githubusercontent.com/wiki/ngageoint/geoq/video/Just%20GeoQ%20video.mp4)/evolving [data sources](https://raw.githubusercontent.com/wiki/ngageoint/geoq/images/Slide6.png) and services (data tsunami)
 * Built for centralized or federated data discovery and dissemination
 * [Easy and intuitive*](https://app03.ozone.nga.mil/geoq/geoq/workcells/work/6768)
 * Built for the cloud
