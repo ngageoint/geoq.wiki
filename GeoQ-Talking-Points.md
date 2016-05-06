@@ -12,7 +12,7 @@ Open Engineering for Data, Applications, Interfaces, Measurement and more
 * [GeoQ is in the top 10 government repositories on GitHub](https://github.com/showcases/government)
 * GeoQ Telecon
 * [GeoQ GitHub Map](http://jrvis.com/red-dwarf/?user=ngageoint&repo=geoq)
-* POTUS Brief (not bad for no funding)
+* [POTUS Brief](http://www.scoopnest.com/user/CBS12/603963890519691264)(not bad for no funding)
 * [GEOHuntsville Summit 2016](https://pbs.twimg.com/media/ChsouW7XIAAGvQ9.jpg:large)
 * [Hack-A-Thon](http://www.waaytv.com/videos?autoStart=true&topVideoCatNo=default&clipId=12406349)
     * New Ideas
