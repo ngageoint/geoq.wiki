@@ -4,6 +4,7 @@
 ###### 72 Articles
 ###### Updated: 11/20/15
 ***
+[<img src="https://scontent.fash1-1.fna.fbcdn.net/v/t1.0-1/p160x160/11150377_10153245855633958_4966907140018887019_n.png?oh=eeea9c07b8e827dc627face336f1049b&oe=57AAEE4A" width="100" height="100" />](http://www.waaytv.com/videos?autoStart=true&topVideoCatNo=default&clipId=12406349 "ABC")
 [<img src="https://scontent-iad3-1.xx.fbcdn.net/hprofile-prn2/v/t1.0-1/p160x160/426143_10150637926082298_489628229_n.jpg?oh=8e5a76da9fd02c184647a64e3500472b&oe=5789C114" width="100" height="100" />](http://www.mitre.org/publications/project-stories/geoq-lets-the-whole-world-lend-a-hand-at-disaster-sites "MITRE")
 [<img src="https://pbs.twimg.com/profile_images/378800000025266789/d7005c8fd2a3fffe51ed69d8d7f7c1c2_400x400.jpeg" width="100" height="100" />](http://federalnewsradio.com/agency-of-the-month-shows/2016/02/nat-wolpert-nga-provides-data-to-first-responders/ "Federal News Radio")
 [<img src="https://fs01.androidpit.info/a/d3/3b/mediaq-d33b08-w192.png" width="100" height="100" />](https://www.youtube.com/watch?v=2KV5N84ceIs "MediaQ USC")
