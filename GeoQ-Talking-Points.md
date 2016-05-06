@@ -19,7 +19,7 @@ Open Engineering for Data, Applications, Interfaces, Measurement and more
     * Prove and disprove ideas
     * Realtime collaboration with users, programmers and industry
     * Mentoring
-    * OPENSHIFT Integration
+    * [OPENSHIFT](https://geohackhsv.geopaas.io:8443/console/) Integration
     * Internet Of Things Integration (IOT) 
  
 **Participating and Partnering on the WWW:** 
