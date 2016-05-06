@@ -7,6 +7,7 @@ GEO Huntsville is one of three economic development and jobs initiatives sponsor
 As part of GEO Huntsville's rapid disaster response regional pilot program called 'Blueprint for Safety', GeoQ is being leveraged as a workflow platform to enable the use of geospatial intelligence to protect the local economy and security of the citizens to remain viable during a crisis.
 
 [geohuntsville]: https://geohuntsville.org
+Learn More [Here](http://prezi.com/omnnms-mb9tm/?utm_campaign=share&utm_medium=copy&rc=ex0share)
 
 ### GeoQ and GEOHuntsville
 
