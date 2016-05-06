@@ -6,15 +6,15 @@ Launched April 4th 2014.
 Open Engineering for Data, Applications, Interfaces, Measurement and more
 ***
 **Transparency:** Engaging all levels of government, industry, academia, and others through understanding, ideas, insight and lessons learned.
-* [YouTube Video](https://www.youtube.com/watch?feature=player_embedded&v=HL_2CuoGz1w)
+* [**YouTube Video**](https://www.youtube.com/watch?feature=player_embedded&v=HL_2CuoGz1w)
 * [Crisis Support GitHub Repositories:](https://github.com/ngageoint) [GeoQ](https://github.com/ngageoint/geoq), [GeoEvents](https://github.com/ngageoint/geoevents), [RFI Generator](https://github.com/ngageoint/rfi-generator),  [Gamification Server](https://github.com/ngageoint/gamification-server), [3 - Chef Installers](https://github.com/ngageoint)
-* [In The News](https://github.com/ngageoint/geoq/wiki/In-The-News), [CNN Video](http://security.blogs.cnn.com/?s=nga+tornado), [White House Briefing](https://www.youtube.com/watch?v=X8eiXjbhfOc#t=26m13s), [Forbes](http://www.forbes.com/sites/federicoguerrini/2014/12/29/the-white-house-strategy-to-improve-disaster-resilience-unlock-data-and-challenge-innovators-to-make-the-most-out-of-them/), [Washington Post](http://www.washingtonpost.com/business/on-it/white-house-hosts-forum-to-discuss-open-data-and-public-safety/2014/01/17/ec7616ba-7d46-11e3-93c1-0e888170b723_story.html), [World Bank](http://www.worldbank.org/en/events/2014/08/06/landconference2015#4), [Humanitarian Open Street Map Team (HOT) Summit 2015](http://summit.hotosm.org/program/), [GEOINT Symposium 2014](http://geointv.com/archive/geoint-2013-keynote-letitia-a-long/) [GeoEnergy Summit](https://twitter.com/joefrancica/status/532553242484670464), [Top 30 Finalists for Igniting Innovation 2014](https://actiac.org/custom-links/10005/54950/62288), [FCW Federal 100 Award 2016](http://www.waaytv.com/videos?autoStart=true&topVideoCatNo=default&clipId=12406349), [2015 Next Gov Bold Award 2015 and Peoples Choice](http://www.nextgov.com/cio-briefing/2015/09/2015-bold-awards-recognize-government-innovators/120584/) and [over 75 other articles](https://github.com/ngageoint/geoq/wiki/In-The-News)
+* [**In The News**](https://github.com/ngageoint/geoq/wiki/In-The-News), [CNN Video](http://security.blogs.cnn.com/?s=nga+tornado), [White House Briefing](https://www.youtube.com/watch?v=X8eiXjbhfOc#t=26m13s), [Forbes](http://www.forbes.com/sites/federicoguerrini/2014/12/29/the-white-house-strategy-to-improve-disaster-resilience-unlock-data-and-challenge-innovators-to-make-the-most-out-of-them/), [Washington Post](http://www.washingtonpost.com/business/on-it/white-house-hosts-forum-to-discuss-open-data-and-public-safety/2014/01/17/ec7616ba-7d46-11e3-93c1-0e888170b723_story.html), [World Bank](http://www.worldbank.org/en/events/2014/08/06/landconference2015#4), [Humanitarian Open Street Map Team (HOT) Summit 2015](http://summit.hotosm.org/program/), [GEOINT Symposium 2014](http://geointv.com/archive/geoint-2013-keynote-letitia-a-long/) [GeoEnergy Summit](https://twitter.com/joefrancica/status/532553242484670464), [Top 30 Finalists for Igniting Innovation 2014](https://actiac.org/custom-links/10005/54950/62288), [FCW Federal 100 Award 2016](http://www.waaytv.com/videos?autoStart=true&topVideoCatNo=default&clipId=12406349), [2015 Next Gov Bold Award 2015 and Peoples Choice](http://www.nextgov.com/cio-briefing/2015/09/2015-bold-awards-recognize-government-innovators/120584/) and [over 75 other articles](https://github.com/ngageoint/geoq/wiki/In-The-News)
 * [GeoQ is in the top 10 government repositories on GitHub](https://github.com/showcases/government)
 * GeoQ Telecon
-* [GeoQ GitHub Map](http://jrvis.com/red-dwarf/?user=ngageoint&repo=geoq)
+* [**GeoQ GitHub Map**](http://jrvis.com/red-dwarf/?user=ngageoint&repo=geoq)
 * [Briefed to POTUS](http://www.scoopnest.com/user/CBS12/603963890519691264) (not bad for no funding)
 * [GEOHuntsville Summit 2016](https://pbs.twimg.com/media/ChsouW7XIAAGvQ9.jpg:large)
-* [2016 Hack-A-Thon](http://www.waaytv.com/videos?autoStart=true&topVideoCatNo=default&clipId=12406349)
+* [**2016 Hack-A-Thon**](http://www.waaytv.com/videos?autoStart=true&topVideoCatNo=default&clipId=12406349)
     * New Ideas
     * Prove and disprove ideas
     * Realtime collaboration with users, programmers and industry
@@ -32,7 +32,7 @@ Open Engineering for Data, Applications, Interfaces, Measurement and more
 * [Common and Structured Observations](https://raw.githubusercontent.com/wiki/ngageoint/geoq/images/Slide4.png)
 * Expose dynamic content in real-time to [GeoQ analysts](https://raw.githubusercontent.com/wiki/ngageoint/geoq/images/Slide5.png), [COPs*](https://app02.ozone.nga.mil/django/incidents/173/2015-nepal-earthquake/#), and products
 * Integrated QA/QC
-* Rapidly integrate traditional and **[nontraditional](https://raw.githubusercontent.com/wiki/ngageoint/geoq/video/Just%20GeoQ%20video.mp4)/evolving [data sources](https://raw.githubusercontent.com/wiki/ngageoint/geoq/images/Slide6.png) and services (data tsunami)
+* Rapidly integrate traditional and [**nontraditional**](https://raw.githubusercontent.com/wiki/ngageoint/geoq/video/Just%20GeoQ%20video.mp4)/evolving [data sources](https://raw.githubusercontent.com/wiki/ngageoint/geoq/images/Slide6.png) and services (data tsunami)
 * Built for centralized or federated data discovery and dissemination
 * [Easy and intuitive*](https://app03.ozone.nga.mil/geoq/geoq/workcells/work/6768)
 * Built for the cloud
