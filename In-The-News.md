@@ -1,8 +1,8 @@
 
 <img src="https://raw.githubusercontent.com/wiki/ngageoint/geoq/images/GeoQ-Logo.png" width="150" height="150" />
 # [GeoQ](https://raw.githubusercontent.com/wiki/ngageoint/geoq/doc/Combined%20GitHub%20GeoQ%20Fact%20Sheetrdb%20WITH%20PUB%20REL.docx) on GitHub - In The News
-###### 72 Articles
-###### Updated: 11/20/15
+###### 74 Articles
+###### Updated: 5/26/16
 ***
 [<img src="https://pbs.twimg.com/media/B87ebGACEAAOnV2.jpg" width="75" height="100" />](http://www.kmimediagroup.com/gif/articles/424-articles-gif/qa-robert-cardillo/7054-qa-robert-cardillo "GIF")
 [<img src="https://scontent.fash1-1.fna.fbcdn.net/v/t1.0-1/p160x160/11150377_10153245855633958_4966907140018887019_n.png?oh=eeea9c07b8e827dc627face336f1049b&oe=57AAEE4A" width="100" height="100" />](http://www.waaytv.com/videos?autoStart=true&topVideoCatNo=default&clipId=12406349 "ABC")
