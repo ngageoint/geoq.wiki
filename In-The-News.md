@@ -5,16 +5,11 @@
 ###### Updated: 5/26/16
 ***
 [<img src="https://pbs.twimg.com/media/B87ebGACEAAOnV2.jpg" width="75" height="100" />](http://www.kmimediagroup.com/gif/articles/424-articles-gif/qa-robert-cardillo/7054-qa-robert-cardillo "GIF")
-
 [<img src="https://pbs.twimg.com/profile_images/590164786538622976/wiIxcvTR_400x400.png" width="100" height="100" />](http://www.waaytv.com/videos/?autoStart=true&topVideoCatNo=default&clipId=12406349g "ABC")
-
 [<img src="https://pbs.twimg.com/profile_images/619634296723230720/Fb1eVVD1_400x400.png" width="100" height="100" />](http://bluecompass-llc.com/2016/08/11/inaugural-hackathon/ "NGA 1st Hack")
-
-[<img src="https://pbs.twimg.com/profile_images/619634296723230720/Fb1eVVD1_400x400.png" width="100" height="100" />](http://www.mitre.org/publications/project-stories/geoq-lets-the-whole-world-lend-a-hand-at-disaster-sites "MITRE")
-
-
+[<img src="https://pbs.twimg.com/profile_images/1748466709/mitre_twitter_400x400.png" width="100" height="100" />](http://www.mitre.org/publications/project-stories/geoq-lets-the-whole-world-lend-a-hand-at-disaster-sites "MITRE")
 [<img src="https://pbs.twimg.com/profile_images/378800000025266789/d7005c8fd2a3fffe51ed69d8d7f7c1c2_400x400.jpeg" width="100" height="100" />](http://federalnewsradio.com/agency-of-the-month-shows/2016/02/nat-wolpert-nga-provides-data-to-first-responders/ "Federal News Radio")
-[<img src="https://fs01.androidpit.info/a/d3/3b/mediaq-d33b08-w192.png" width="100" height="100" />](https://www.youtube.com/watch?v=2KV5N84ceIs "MediaQ USC")
+[<img src="https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQEwrtq7tUK9j2kXVOvG_ttRcA81jU4HLjAqndflyccZuI_WlMjwQ" width="100" height="100" />](https://www.youtube.com/watch?v=2KV5N84ceIs "MediaQ USC")
 [<img src="https://pbs.twimg.com/profile_images/378800000082684764/8262b4998795dc7168ad6d6012870916_400x400.png" width="100" height="100" />](http://www.gamification.co/2015/11/11/geoq-game-based-training-tool-for-first-responders "Gamification Co")
 [<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/Seal_of_the_President_of_the_United_States.svg/110px-Seal_of_the_President_of_the_United_States.svg.png" width="100" height="100" />](http://www.scoopnest.com/user/CBS12/603963890519691264 "NGA Director Brief to POTUS (GeoQ)")
 [<img src="https://sp.yimg.com/xj/th?id=OIP.M9e8a9e350ea932741446078055767f44o0&pid=15.1&P=0&w=300&h=300" width="100" height="100" />](https://raw.githubusercontent.com/wiki/ngageoint/geoq/images/IEEE-BigData-2015.pdf "USC IEEE Paper")
@@ -22,7 +17,7 @@
 [<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRRvW-6W2nrqn6VbWlDEE7mm0pN5vXKU2plbGB9lUc9Zvtfj-zk" width="110" height="110" />](https://www.youtube.com/watch?v=HL_2CuoGz1w "GeoQ Video")
 [<img src="http://cdn.nextgov.com/media/img/upload/2015/08/06/Post_header/nextgov-large.jpg" width="200" height="100" />](http://www.nextgov.com/cio-briefing/2015/09/2015-bold-awards-recognize-government-innovators/120584/ "Next Gov Bold Award")
 [<img src="https://www.whitehouse.gov/sites/default/files/image/pif-logo_0.jpg" width="100" height="100" />](https://www.whitehouse.gov/the-press-office/2015/08/17/fact-sheet-president-obama-signs-executive-order-making-presidential "White House")
-[<img src="https://pbs.twimg.com/profile_images/1206801884/USGIF_twitter_400x400.png" width="100" height="100" />](http://trajectorymagazine.com/defense-intelligence/item/1955-a-new-wave-of-innovation.html "USGIF Trajectory Magazine")
+[<img src="https://pbs.twimg.com/profile_images/757630048039866369/piM8WD_I_400x400.jpg" width="100" height="100" />](http://trajectorymagazine.com/defense-intelligence/item/1955-a-new-wave-of-innovation.html "USGIF Trajectory Magazine")
 [<img src="http://cdn2.btrstatic.com/pics/hostpics/thumbs/8f08d5fd-f8d3-4364-a829-39c47e172de8_t_128.jpg" width="100" height="100" />](http://trajectorymagazine.com/got-geoint/item/1946-podcast-geo-huntsville-nga.html "Blog Talk Radio")
 [<img src="https://pbs.twimg.com/profile_images/3379693153/1008914c0ae75c9efb5f9c0161fce9a2_400x400.png" width="100" height="100" />](http://www.reuters.com/article/2015/05/22/us-usa-military-nga-idUSKBN0O72JE20150522 "Reuters")
 [<img src="https://pbs.twimg.com/profile_images/508960761826131968/LnvhR8ED_400x400.png" width="100" height="100" />](http://security.blogs.cnn.com/?s=nga+tornado "CNN")
@@ -30,7 +25,7 @@
 [<img src="https://www.whitehouse.gov/profiles/forall/modules/custom/gov_whitehouse_www/images/icons/wh_logo_seal.png" width="150" height="100" />](https://www.youtube.com/watch?v=X8eiXjbhfOc#t=26m13s "White House")
 [<img src="http://is3.mzstatic.com/image/pf/us/r30/Podcasts7/v4/8b/bb/26/8bbb26af-f5ec-0bda-43e1-fc8995d2dfa5/mza_7950423272872876564.600x600-75.jpg" width="100" height="100" />](https://soundcloud.com/nga_geoint/episode-2-ben-balter "GeoInteresting")
 [<img src="http://www.shermanreport.com/wp-content/uploads/2013/08/Forbes-logo.jpg" width="200" height="100" />](http://www.forbes.com/sites/federicoguerrini/2014/12/29/the-white-house-strategy-to-improve-disaster-resilience-unlock-data-and-challenge-innovators-to-make-the-most-out-of-them/ "Forbes")
-[<img src="https://pbs.twimg.com/profile_images/378800000252568100/7a366ac8d0f934b5318e721ba049e9b1_400x400.png" width="100" height="100" />](http://www.washingtonpost.com/business/on-it/white-house-hosts-forum-to-discuss-open-data-and-public-safety/2014/01/17/ec7616ba-7d46-11e3-93c1-0e888170b723_story.html "The Washington Post")
+[<img src="https://pbs.twimg.com/profile_images/753656134565785600/iQ1GX-ov_400x400.jpg" width="100" height="100" />](http://www.washingtonpost.com/business/on-it/white-house-hosts-forum-to-discuss-open-data-and-public-safety/2014/01/17/ec7616ba-7d46-11e3-93c1-0e888170b723_story.html "The Washington Post")
 [<img src="http://cdn.defenseone.com/defenseone/img/logo.png" width="125" height="100" />](http://www.defenseone.com/technology/2015/09/how-nga-turning-disaster-relief-mapping-game/122423/ "Defense One")
 [<img src="https://pbs.twimg.com/media/CGCiANiUgAAgYIw.jpg" width="175" height="100" />](https://medium.com/the-pathfinder/in-the-early-spring-of-2015-maryland-commuters-returning-home-from-the-national-geospatial-1a8cbc66f4d3 "Pathfinder")
 [<img src="https://pbs.twimg.com/profile_images/519538829858852865/Rw_sIo6T.png" width="100" height="100" />](https://storify.com/NGA_GEOINT/nga-geo-energy-summit/ "Storify")
@@ -38,7 +33,7 @@
 [<img src="http://library.ustda.gov/images/FNRlogo.jpg" width="100" height="100" />](http://www.federalnewsradio.com/476/3594664/Saving-lives-one-mobile-app-at-a-time "Federal News Radio")
 [<img src="http://twimgs.com/infoweek/green/020810/IW_Government.gif" width="200" height="75" />](http://www.informationweek.com/government/mobile-and-wireless/white-house-showcases-disaster-response-tools/d/d-id/1297765 "Information Week")
 [<img src="http://static3.businessinsider.com/image/544e9ea56bb3f7554c911e8d-480/bilogo-185f7c-on-white.png" width="200" height="100" />](http://www.businessinsider.com/r-intelligence-agency-opening-up-to-a-changing-world-2015-5 "Business Insider")
-[<img src="https://pbs.twimg.com/profile_images/565993465809354752/2bfuKNsm_400x400.png" width="100" height="100" />](https://www.nga.mil/MediaRoom/LeadingStories/Pages/GitHubGovernmentEvangelistvisitsNGA.aspx "NGA.mil")
+[<img src="https://pbs.twimg.com/profile_images/740937134358417413/PSU25shQ_400x400.jpg" width="100" height="100" />](https://www.nga.mil/MediaRoom/LeadingStories/Pages/GitHubGovernmentEvangelistvisitsNGA.aspx "NGA.mil")
 [<img src="https://media.licdn.com/media/AAEAAQAAAAAAAALZAAAAJDQ2MmIxY2IyLWU5M2QtNDI3MC04OTEzLTZiOWFhZTllY2NmYg.png" width="200" height="75" />](http://archive.federaltimes.com/article/20140703/FEDIT/307030010/NGA-taps-crowd-improve-disaster-response "Federal Times")
 [<img src="http://static.tumblr.com/w03chid/Q2zlw8jsa/logo-website.png" width="200" height="75" />](http://http://fedscoop.com/agencies-showcase-disaster-tech-white-house-demo-day/ "Fedscoop")
 [<img src="https://pbs.twimg.com/profile_images/655543016/CIO4cotwittersquare.gif" width="100" height="100" />](http://www.cio.com/article/2896587/developer/feds-look-to-developers-to-improve-big-data-open-source-projects.html "CIO")
