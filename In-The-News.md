@@ -30,7 +30,7 @@
 [<img src="https://pbs.twimg.com/media/CGCiANiUgAAgYIw.jpg" width="175" height="100" />](https://medium.com/the-pathfinder/in-the-early-spring-of-2015-maryland-commuters-returning-home-from-the-national-geospatial-1a8cbc66f4d3 "Pathfinder")
 [<img src="https://pbs.twimg.com/profile_images/519538829858852865/Rw_sIo6T.png" width="100" height="100" />](https://storify.com/NGA_GEOINT/nga-geo-energy-summit/ "Storify")
 [<img src="http://fcw.com/design/gig/fcw/2012/img/fcw-logo.png" width="200" height="100" />](http://fcw.com/Articles/2014/03/17/Why-maps-matter.aspx?Page=2/ "Federal Computer Week")
-[<img src="http://library.ustda.gov/images/FNRlogo.jpg" width="100" height="100" />](http://www.federalnewsradio.com/476/3594664/Saving-lives-one-mobile-app-at-a-time "Federal News Radio")
+[<img src="https://pbs.twimg.com/profile_images/378800000025266789/d7005c8fd2a3fffe51ed69d8d7f7c1c2_400x400.jpeg" width="100" height="100" />](http://www.federalnewsradio.com/476/3594664/Saving-lives-one-mobile-app-at-a-time "Federal News Radio")
 [<img src="http://twimgs.com/infoweek/green/020810/IW_Government.gif" width="200" height="75" />](http://www.informationweek.com/government/mobile-and-wireless/white-house-showcases-disaster-response-tools/d/d-id/1297765 "Information Week")
 [<img src="http://static3.businessinsider.com/image/544e9ea56bb3f7554c911e8d-480/bilogo-185f7c-on-white.png" width="200" height="100" />](http://www.businessinsider.com/r-intelligence-agency-opening-up-to-a-changing-world-2015-5 "Business Insider")
 [<img src="https://pbs.twimg.com/profile_images/740937134358417413/PSU25shQ_400x400.jpg" width="100" height="100" />](https://www.nga.mil/MediaRoom/LeadingStories/Pages/GitHubGovernmentEvangelistvisitsNGA.aspx "NGA.mil")
