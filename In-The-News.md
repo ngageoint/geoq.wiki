@@ -5,6 +5,7 @@
 ###### Updated: 5/26/16
 ***
 [<img src="https://pbs.twimg.com/media/B87ebGACEAAOnV2.jpg" width="75" height="100" />](http://www.kmimediagroup.com/gif/articles/424-articles-gif/qa-robert-cardillo/7054-qa-robert-cardillo "Robert Cardillo")
+[<img src="https://pbs.twimg.com/profile_images/188987758/NCAA_primaryc_400x400.gif" width="100" height="100" />](http://www.ncaa.com/news/football/article/2016-09-25/penn-state-football-tyler-yazujian-collegiate-renaissance-man "PSU")
 [<img src="https://pbs.twimg.com/profile_images/590164786538622976/wiIxcvTR_400x400.png" width="100" height="100" />](http://www.waaytv.com/videos/?autoStart=true&topVideoCatNo=default&clipId=12406349g "ABC")
 [<img src="https://pbs.twimg.com/profile_images/619634296723230720/Fb1eVVD1_400x400.png" width="100" height="100" />](http://bluecompass-llc.com/2016/08/11/inaugural-hackathon/ "NGA 1st Hack")
 [<img src="https://pbs.twimg.com/profile_images/1748466709/mitre_twitter_400x400.png" width="100" height="100" />](http://www.mitre.org/publications/project-stories/geoq-lets-the-whole-world-lend-a-hand-at-disaster-sites "MITRE")
@@ -45,7 +46,7 @@
 [<img src="https://pbs.twimg.com/profile_images/378800000655903527/0f7efa63cc7b693ee10076784dd5a075_400x400.png" width="125" height="100" />](https://actiac.org/custom-links/10005/54950/62288 "ACT-IAC")
 [<img src="http://m.c.lnkd.licdn.com/media/p/8/005/056/1b3/13ad30e.png" width="125" height="100" />](http://www.fiercegovernmentit.com/story/nga-releases-open-source-code-github/2014-04-07 "Fierce Government IT")
 [<img src="http://media.directionsmedia.net/directionsmag/channels/pressreleases/dm-LOGO-320_2.jpg" width="125" height="100" />](http://www.directionsmag.com/pressreleases/nga-joins-github-offers-code-to-help-disaster-response/394293 "Directions Magazine")
-[<img src="http://www.worldbank.org/content/dam/wbr/share-logo/sharing-wb-logo-clear.png" width="100" height="100" />](http://www.worldbank.org/en/events/2014/08/06/landconference2015#4 "World Bank")
+[<img src="https://pbs.twimg.com/profile_images/659412932409757696/h664VMe1_400x400.png" width="100" height="100" />](http://www.worldbank.org/en/events/2014/08/06/landconference2015#4 "World Bank")
 [<img src="http://cdn2.hubspot.net/hub/392646/file-1455323070-jpg/images/Events/Mobile_Marketer.jpg" width="100" height="100" />](http://www.mobilemarketer.com/cms/news/social-networks/17027.html "Mobile Marketer")
 [<img src="https://pbs.twimg.com/profile_images/478929675561873408/G6SiZUh__400x400.png" width="100" height="100" />](http://www.kmimediagroup.com/geospatial-intelligence-forum/424-articles-gif/q-a-letitia-a-long/5066-q-a-letitia-a-long "Geospatial Intelligence Forum")
 [<img src="https://www.aspirations.org/sites/all/themes/aspirations/logo.png" width="100" height="75" />](https://www.aspirations.org/blog/white-house-safety-datapalooza "Aspirations.org")
