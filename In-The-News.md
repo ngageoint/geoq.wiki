@@ -6,7 +6,7 @@
 ***
 
 [<img src="http://www.kmimediagroup.com/media/k2/items/cache/5f79eb6b153810a3b962a1f6c4507467_XS.jpg" width="75" height="100" />](http://www.kmimediagroup.com/gif/articles/424-articles-gif/qa-robert-cardillo/7054-qa-robert-cardillo "Robert Cardillo")
-[<img src="https://www.geoplatform.gov/img/other/workshop.jpg" width="100" height="75" />](http://www.kmimediagroup.com/gif/articles/424-articles-gif/qa-robert-cardillo/7054-qa-robert-cardillo "Geospatial Platform Workgroup 12/8/16")
+[<img src="https://www.geoplatform.gov/img/other/workshop.jpg" width="150" height="100" />](http://www.kmimediagroup.com/gif/articles/424-articles-gif/qa-robert-cardillo/7054-qa-robert-cardillo "Geospatial Platform Workgroup 12/8/16")
 [<img src="https://pbs.twimg.com/profile_images/188987758/NCAA_primaryc_400x400.gif" width="100" height="100" />](http://www.ncaa.com/news/football/article/2016-09-25/penn-state-football-tyler-yazujian-collegiate-renaissance-man "PSU")
 [<img src="https://pbs.twimg.com/profile_images/590164786538622976/wiIxcvTR_400x400.png" width="100" height="100" />](http://www.waaytv.com/videos/?autoStart=true&topVideoCatNo=default&clipId=12406349g "ABC")
 [<img src="https://pbs.twimg.com/profile_images/619634296723230720/Fb1eVVD1_400x400.png" width="100" height="100" />](http://bluecompass-llc.com/2016/08/11/inaugural-hackathon/ "NGA 1st Hack")
