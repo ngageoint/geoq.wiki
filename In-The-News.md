@@ -2,7 +2,7 @@
 <img src="https://raw.githubusercontent.com/wiki/ngageoint/geoq/images/GeoQ-Logo.png" width="150" height="150" />
 # [GeoQ](https://raw.githubusercontent.com/wiki/ngageoint/geoq/doc/Combined%20GitHub%20GeoQ%20Fact%20Sheetrdb%20WITH%20PUB%20REL.docx) on GitHub - In The News
 ###### 74 Articles
-###### Updated: 5/26/16
+###### Updated: 12/09/16
 ***
 [<img src="https://pbs.twimg.com/media/B87ebGACEAAOnV2.jpg" width="75" height="100" />](http://www.kmimediagroup.com/gif/articles/424-articles-gif/qa-robert-cardillo/7054-qa-robert-cardillo "Robert Cardillo")
 [<img src="https://pbs.twimg.com/profile_images/188987758/NCAA_primaryc_400x400.gif" width="100" height="100" />](http://www.ncaa.com/news/football/article/2016-09-25/penn-state-football-tyler-yazujian-collegiate-renaissance-man "PSU")
