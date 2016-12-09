@@ -69,7 +69,7 @@
 [<img src="https://pbs.twimg.com/profile_images/378800000640332640/7556786cbf0c5b572164f1cc78139d75_400x400.jpeg" width="100" height="100" />](http://geointworld.net/NewsDetails?Id=30043&Act=View&title=NGA-Publishes-Gamification-Software-to-GitHub/ "GeoIntWorld")
 [<img src="https://pbs.twimg.com/profile_images/729365899828989952/o0AuZCNW_400x400.jpg" width="100" height="100" />](http://recode.net/2014/07/29/at-white-house-natural-disaster-day-new-apps-to-help-recovery/ "re/code")
 [<img src="https://pbs.twimg.com/profile_images/559038877143273474/QYI7Qq89_400x400.jpeg" width="100" height="100" />](http://www.emsworld.com/article/11625179/new-technologies-for-emergency-agencies "EMS World")
-[<img src="https://pbs.twimg.com/profile_images/743126503760613376/PmhhLCrl_400x400.jpg" width="100" height="100" />](https://www.mapillary.com/integrations.html "Mapillary")
+[<img src="https://pbs.twimg.com/profile_images/783279612604325888/Vd6419Pi_400x400.jpg" width="100" height="100" />](https://www.mapillary.com/integrations.html "Mapillary")
 [<img src="http://darkbladesystems.com/wp-content/uploads/2014/01/DarkBladeLogo_400.png" width="125" height="75" />](http://darkbladesystems.com/nga-taps-crowd-to-improve-disaster-response/ "Dark Blade Systems")
 [<img src="http://gadgets.ndtv.com/images/ndtvgadgetlogo.png" width="125" height="75" />](http://gadgets.ndtv.com/internet/news/us-national-geospatial-intelligence-agency-opening-up-to-a-changing-world-695542 "gadgets.ndtv.com")
 [<img src="https://pbs.twimg.com/profile_images/592786530948784129/kYFv3d70_400x400.jpg" width="100" height="100" />](https://www.federallabs.org/nga-publishes-gamification-software-to-github/ "Federal Laboratory Consortium")
