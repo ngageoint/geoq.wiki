@@ -20,7 +20,7 @@
 [<img src="https://www.whitehouse.gov/sites/default/files/image/pif-logo_0.jpg" width="100" height="100" />](https://www.whitehouse.gov/the-press-office/2015/08/17/fact-sheet-president-obama-signs-executive-order-making-presidential "White House")
 [<img src="https://pbs.twimg.com/profile_images/757630048039866369/piM8WD_I_400x400.jpg" width="100" height="100" />](http://trajectorymagazine.com/defense-intelligence/item/1955-a-new-wave-of-innovation.html "USGIF Trajectory Magazine")
 [<img src="http://cdn2.btrstatic.com/pics/hostpics/thumbs/8f08d5fd-f8d3-4364-a829-39c47e172de8_t_128.jpg" width="100" height="100" />](http://trajectorymagazine.com/got-geoint/item/1946-podcast-geo-huntsville-nga.html "Blog Talk Radio")
-[<img src="https://pbs.twimg.com/profile_images/3379693153/1008914c0ae75c9efb5f9c0161fce9a2_400x400.png" width="100" height="100" />](http://www.reuters.com/article/2015/05/22/us-usa-military-nga-idUSKBN0O72JE20150522 "Reuters")
+[<img src="https://pbs.twimg.com/profile_images/806242452528975872/noWUmHen_400x400.jpg" width="100" height="100" />](http://www.reuters.com/article/2015/05/22/us-usa-military-nga-idUSKBN0O72JE20150522 "Reuters")
 [<img src="https://pbs.twimg.com/profile_images/508960761826131968/LnvhR8ED_400x400.png" width="100" height="100" />](http://security.blogs.cnn.com/?s=nga+tornado "CNN")
 [<img src="https://yt3.ggpht.com/-vZfPtqj_Tts/AAAAAAAAAAI/AAAAAAAAAAA/SGAhrnB5ozo/s88-c-k-no/photo.jpg" width="100" height="100" />](https://www.youtube.com/watch?v=DE9VMGzgmnE "HOT Summit")
 [<img src="https://www.whitehouse.gov/profiles/forall/modules/custom/gov_whitehouse_www/images/icons/wh_logo_seal.png" width="150" height="100" />](https://www.youtube.com/watch?v=X8eiXjbhfOc#t=26m13s "White House")
