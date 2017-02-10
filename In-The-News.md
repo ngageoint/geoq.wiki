@@ -2,11 +2,15 @@
 <img src="https://raw.githubusercontent.com/wiki/ngageoint/geoq/images/GeoQ-Logo.png" width="150" height="150" />
 # [GeoQ](https://raw.githubusercontent.com/wiki/ngageoint/geoq/doc/Combined%20GitHub%20GeoQ%20Fact%20Sheetrdb%20WITH%20PUB%20REL.docx) on GitHub - In The News
 ###### 74 Articles
-###### Updated: 5/26/16
+###### Updated: 12/09/16
 ***
-[<img src="https://pbs.twimg.com/media/B87ebGACEAAOnV2.jpg" width="75" height="100" />](http://www.kmimediagroup.com/gif/articles/424-articles-gif/qa-robert-cardillo/7054-qa-robert-cardillo "Robert Cardillo")
+
+[<img src="http://www.kmimediagroup.com/media/k2/items/cache/5f79eb6b153810a3b962a1f6c4507467_XS.jpg" width="75" height="100" />](http://www.kmimediagroup.com/gif/articles/424-articles-gif/qa-robert-cardillo/7054-qa-robert-cardillo "Robert Cardillo")
+[<img src="https://www.geoplatform.gov/img/other/workshop.jpg" width="150" height="100" />](http://www.kmimediagroup.com/gif/articles/424-articles-gif/qa-robert-cardillo/7054-qa-robert-cardillo "Geospatial Platform Workgroup 12/8/16")
+[<img src="https://pbs.twimg.com/profile_images/188987758/NCAA_primaryc_400x400.gif" width="100" height="100" />](http://www.ncaa.com/news/football/article/2016-09-25/penn-state-football-tyler-yazujian-collegiate-renaissance-man "PSU")
 [<img src="https://pbs.twimg.com/profile_images/590164786538622976/wiIxcvTR_400x400.png" width="100" height="100" />](http://www.waaytv.com/videos/?autoStart=true&topVideoCatNo=default&clipId=12406349g "ABC")
 [<img src="https://pbs.twimg.com/profile_images/619634296723230720/Fb1eVVD1_400x400.png" width="100" height="100" />](http://bluecompass-llc.com/2016/08/11/inaugural-hackathon/ "NGA 1st Hack")
+[<img src="https://pbs.twimg.com/profile_images/661276587703140352/U_bgif5i_400x400.jpg" width="100" height="100" />](http://geospatial-solutions.com/geoq-robust-homeland-security-tools-for-first-responders/ "Geospatial Solutions")
 [<img src="https://pbs.twimg.com/profile_images/1748466709/mitre_twitter_400x400.png" width="100" height="100" />](http://www.mitre.org/publications/project-stories/geoq-lets-the-whole-world-lend-a-hand-at-disaster-sites "MITRE")
 [<img src="https://pbs.twimg.com/profile_images/378800000025266789/d7005c8fd2a3fffe51ed69d8d7f7c1c2_400x400.jpeg" width="100" height="100" />](http://federalnewsradio.com/agency-of-the-month-shows/2016/02/nat-wolpert-nga-provides-data-to-first-responders/ "Federal News Radio")
 [<img src="https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQEwrtq7tUK9j2kXVOvG_ttRcA81jU4HLjAqndflyccZuI_WlMjwQ" width="100" height="100" />](https://www.youtube.com/watch?v=2KV5N84ceIs "MediaQ USC")
@@ -19,7 +23,7 @@
 [<img src="https://www.whitehouse.gov/sites/default/files/image/pif-logo_0.jpg" width="100" height="100" />](https://www.whitehouse.gov/the-press-office/2015/08/17/fact-sheet-president-obama-signs-executive-order-making-presidential "White House")
 [<img src="https://pbs.twimg.com/profile_images/757630048039866369/piM8WD_I_400x400.jpg" width="100" height="100" />](http://trajectorymagazine.com/defense-intelligence/item/1955-a-new-wave-of-innovation.html "USGIF Trajectory Magazine")
 [<img src="http://cdn2.btrstatic.com/pics/hostpics/thumbs/8f08d5fd-f8d3-4364-a829-39c47e172de8_t_128.jpg" width="100" height="100" />](http://trajectorymagazine.com/got-geoint/item/1946-podcast-geo-huntsville-nga.html "Blog Talk Radio")
-[<img src="https://pbs.twimg.com/profile_images/3379693153/1008914c0ae75c9efb5f9c0161fce9a2_400x400.png" width="100" height="100" />](http://www.reuters.com/article/2015/05/22/us-usa-military-nga-idUSKBN0O72JE20150522 "Reuters")
+[<img src="https://pbs.twimg.com/profile_images/806242452528975872/noWUmHen_400x400.jpg" width="100" height="100" />](http://www.reuters.com/article/2015/05/22/us-usa-military-nga-idUSKBN0O72JE20150522 "Reuters")
 [<img src="https://pbs.twimg.com/profile_images/508960761826131968/LnvhR8ED_400x400.png" width="100" height="100" />](http://security.blogs.cnn.com/?s=nga+tornado "CNN")
 [<img src="https://yt3.ggpht.com/-vZfPtqj_Tts/AAAAAAAAAAI/AAAAAAAAAAA/SGAhrnB5ozo/s88-c-k-no/photo.jpg" width="100" height="100" />](https://www.youtube.com/watch?v=DE9VMGzgmnE "HOT Summit")
 [<img src="https://www.whitehouse.gov/profiles/forall/modules/custom/gov_whitehouse_www/images/icons/wh_logo_seal.png" width="150" height="100" />](https://www.youtube.com/watch?v=X8eiXjbhfOc#t=26m13s "White House")
@@ -30,7 +34,7 @@
 [<img src="https://pbs.twimg.com/media/CGCiANiUgAAgYIw.jpg" width="175" height="100" />](https://medium.com/the-pathfinder/in-the-early-spring-of-2015-maryland-commuters-returning-home-from-the-national-geospatial-1a8cbc66f4d3 "Pathfinder")
 [<img src="https://pbs.twimg.com/profile_images/519538829858852865/Rw_sIo6T.png" width="100" height="100" />](https://storify.com/NGA_GEOINT/nga-geo-energy-summit/ "Storify")
 [<img src="http://fcw.com/design/gig/fcw/2012/img/fcw-logo.png" width="200" height="100" />](http://fcw.com/Articles/2014/03/17/Why-maps-matter.aspx?Page=2/ "Federal Computer Week")
-[<img src="http://library.ustda.gov/images/FNRlogo.jpg" width="100" height="100" />](http://www.federalnewsradio.com/476/3594664/Saving-lives-one-mobile-app-at-a-time "Federal News Radio")
+[<img src="https://pbs.twimg.com/profile_images/378800000025266789/d7005c8fd2a3fffe51ed69d8d7f7c1c2_400x400.jpeg" width="100" height="100" />](http://www.federalnewsradio.com/476/3594664/Saving-lives-one-mobile-app-at-a-time "Federal News Radio")
 [<img src="http://twimgs.com/infoweek/green/020810/IW_Government.gif" width="200" height="75" />](http://www.informationweek.com/government/mobile-and-wireless/white-house-showcases-disaster-response-tools/d/d-id/1297765 "Information Week")
 [<img src="http://static3.businessinsider.com/image/544e9ea56bb3f7554c911e8d-480/bilogo-185f7c-on-white.png" width="200" height="100" />](http://www.businessinsider.com/r-intelligence-agency-opening-up-to-a-changing-world-2015-5 "Business Insider")
 [<img src="https://pbs.twimg.com/profile_images/740937134358417413/PSU25shQ_400x400.jpg" width="100" height="100" />](https://www.nga.mil/MediaRoom/LeadingStories/Pages/GitHubGovernmentEvangelistvisitsNGA.aspx "NGA.mil")
@@ -45,7 +49,7 @@
 [<img src="https://pbs.twimg.com/profile_images/378800000655903527/0f7efa63cc7b693ee10076784dd5a075_400x400.png" width="125" height="100" />](https://actiac.org/custom-links/10005/54950/62288 "ACT-IAC")
 [<img src="http://m.c.lnkd.licdn.com/media/p/8/005/056/1b3/13ad30e.png" width="125" height="100" />](http://www.fiercegovernmentit.com/story/nga-releases-open-source-code-github/2014-04-07 "Fierce Government IT")
 [<img src="http://media.directionsmedia.net/directionsmag/channels/pressreleases/dm-LOGO-320_2.jpg" width="125" height="100" />](http://www.directionsmag.com/pressreleases/nga-joins-github-offers-code-to-help-disaster-response/394293 "Directions Magazine")
-[<img src="http://www.worldbank.org/content/dam/wbr/share-logo/sharing-wb-logo-clear.png" width="100" height="100" />](http://www.worldbank.org/en/events/2014/08/06/landconference2015#4 "World Bank")
+[<img src="https://pbs.twimg.com/profile_images/659412932409757696/h664VMe1_400x400.png" width="100" height="100" />](http://www.worldbank.org/en/events/2014/08/06/landconference2015#4 "World Bank")
 [<img src="http://cdn2.hubspot.net/hub/392646/file-1455323070-jpg/images/Events/Mobile_Marketer.jpg" width="100" height="100" />](http://www.mobilemarketer.com/cms/news/social-networks/17027.html "Mobile Marketer")
 [<img src="https://pbs.twimg.com/profile_images/478929675561873408/G6SiZUh__400x400.png" width="100" height="100" />](http://www.kmimediagroup.com/geospatial-intelligence-forum/424-articles-gif/q-a-letitia-a-long/5066-q-a-letitia-a-long "Geospatial Intelligence Forum")
 [<img src="https://www.aspirations.org/sites/all/themes/aspirations/logo.png" width="100" height="75" />](https://www.aspirations.org/blog/white-house-safety-datapalooza "Aspirations.org")
@@ -68,11 +72,11 @@
 [<img src="https://pbs.twimg.com/profile_images/378800000640332640/7556786cbf0c5b572164f1cc78139d75_400x400.jpeg" width="100" height="100" />](http://geointworld.net/NewsDetails?Id=30043&Act=View&title=NGA-Publishes-Gamification-Software-to-GitHub/ "GeoIntWorld")
 [<img src="https://pbs.twimg.com/profile_images/729365899828989952/o0AuZCNW_400x400.jpg" width="100" height="100" />](http://recode.net/2014/07/29/at-white-house-natural-disaster-day-new-apps-to-help-recovery/ "re/code")
 [<img src="https://pbs.twimg.com/profile_images/559038877143273474/QYI7Qq89_400x400.jpeg" width="100" height="100" />](http://www.emsworld.com/article/11625179/new-technologies-for-emergency-agencies "EMS World")
-[<img src="https://pbs.twimg.com/profile_images/743126503760613376/PmhhLCrl_400x400.jpg" width="100" height="100" />](https://www.mapillary.com/integrations.html "Mapillary")
+[<img src="https://pbs.twimg.com/profile_images/783279612604325888/Vd6419Pi_400x400.jpg" width="100" height="100" />](https://www.mapillary.com/integrations.html "Mapillary")
 [<img src="http://darkbladesystems.com/wp-content/uploads/2014/01/DarkBladeLogo_400.png" width="125" height="75" />](http://darkbladesystems.com/nga-taps-crowd-to-improve-disaster-response/ "Dark Blade Systems")
 [<img src="http://gadgets.ndtv.com/images/ndtvgadgetlogo.png" width="125" height="75" />](http://gadgets.ndtv.com/internet/news/us-national-geospatial-intelligence-agency-opening-up-to-a-changing-world-695542 "gadgets.ndtv.com")
 [<img src="https://pbs.twimg.com/profile_images/592786530948784129/kYFv3d70_400x400.jpg" width="100" height="100" />](https://www.federallabs.org/nga-publishes-gamification-software-to-github/ "Federal Laboratory Consortium")
-[<img src="https://sensorsandsystems.com/wp-content/uploads/2016/02/logo.png" width="175" height="100" />](https://sensorsandsystems.com/news/top-stories/corporate-news/35095-nga-publishes-gamification-software-to-github.html "Sensor and Systems")
+[<img src="https://pbs.twimg.com/profile_images/2225085207/Sensors_SystemsIcon2_400x400.jpg" width="100" height="100" />](https://sensorsandsystems.com/news/top-stories/corporate-news/35095-nga-publishes-gamification-software-to-github.html "Sensor and Systems")
 [<img src="https://pbs.twimg.com/profile_images/3157254004/d988305fdd810f1b722b679121cfc1e3_400x400.png" width="100" height="100" />](http://www.kmimediagroup.com/component/k2/424-articles-gif/q-a-letitia-a-long "KMI Media Group")
 [<img src="https://pbs.twimg.com/profile_images/459485451791761409/Hl8HbIaR_400x400.png" width="100" height="100" />](http://www.crowdsourcing.org/search?q=geoq&c=0 "Crowdsourcing.org")
 [<img src="https://clavin.bericotechnologies.com/wp-content/uploads/2015/04/geoint2013-2.gif" width="100" height="100" />](http://geointv.com/archive/geoint-2013-keynote-letitia-a-long/ "40 minutes and 40 seconds")
