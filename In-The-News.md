@@ -3,7 +3,7 @@
 
 # [GeoQ](https://raw.githubusercontent.com/wiki/ngageoint/geoq/doc/Combined%20GitHub%20GeoQ%20Fact%20Sheetrdb%20WITH%20PUB%20REL.docx) on GitHub - In The News
 ###### 74 Articles
-###### Updated: 12/09/16
+###### Updated: 4/24/18
 ***
 
 [<img src="https://ih0.redbubble.net/image.145249770.7798/flat,800x800,075,f.u1.jpg" width="100" height="100" />](http://www.ncaa.com/news/football/article/2016-09-25/penn-state-football-tyler-yazujian-collegiate-renaissance-man "PSU")
