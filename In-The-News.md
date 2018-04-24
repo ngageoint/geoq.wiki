@@ -56,7 +56,7 @@
 [<img src="https://www.aspirations.org/sites/all/themes/aspirations/logo.png" width="100" height="75" />](https://www.aspirations.org/blog/white-house-safety-datapalooza "Aspirations.org")
 [<img src="http://sesda3.com/wp-content/uploads/2009/03/eij.gif" width="75" height="100" />](http://eijournal.com/print/column/nga-responds-to-colorado-floods "Earth Imaging Journal")
 [<img src="http://www.fluentu.com/blog/english/wp-content/uploads/sites/4/2015/04/practice-english-online.png" width="100" height="100" />](https://twitter.com/search?q=nga%20%20geoq&src=typd "Twitter")
-[<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/US-CoastGuard-Seal.svg/330px-US-CoastGuard-Seal.svg.png" width="100" height="100" />](http://www.uscg.mil/hq/cg5/cg544/Waves%20on%20the%20Waterfront/WOW%20APRIL%202013.pdf "Waves On The Waterfront")
+[<img src="https://ih0.redbubble.net/image.195292068.7128/flat,800x800,070,f.u1.jpg" width="100" height="100" />](http://www.uscg.mil/hq/cg5/cg544/Waves%20on%20the%20Waterfront/WOW%20APRIL%202013.pdf "Waves On The Waterfront")
 [<img src="https://pbs.twimg.com/profile_images/3608414359/dd102f2c526e78c87cc63d886bb19d47_400x400.png" width="100" height="100" />](http://breakingdefense.com/2013/11/intel-maps-from-nga-help-boost-philippine-disaster-response-4-more-ospreys/ "Breaking Defense")
 [<img src="https://pbs.twimg.com/profile_images/720940572853149696/FmbFR-gv_400x400.jpg" width="100" height="100" />](http://geospatialworld.net/News/View.aspx?id=28796_Article "Geospatial World Weekly")
 [<img src="https://pbs.twimg.com/profile_images/640676125539217409/AfsIuI14_400x400.jpg" width="100" height="75" />](https://ctovision.com/2014/05/nga-continues-engage-open-source-community-via-github/ "CTOVision")
