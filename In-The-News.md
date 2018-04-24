@@ -67,7 +67,8 @@
 [<img src="https://pbs.twimg.com/profile_images/540134684705824768/PA2MZzVq_400x400.jpeg" width="100" height="100" />](http://projects.datalook.io/search/?q=geoq "DataLook")
 [<img src="http://ctovision.com/wp-content/uploads/GCN.png" width="100" height="100" />](http://gcn.com/blogs/pulse/2014/10/nga-gamification.aspx "Government Computer News")
 [<img src="https://pbs.twimg.com/profile_images/525356670382133248/muq55HrN.png" width="100" height="100" />](https://www.data.gov/disasters/earthquakes/ "Data.Gov")
-[<img src="http://humanfly.wpengine.com/wp-content/uploads/2013/03/NGA-Pathfinder-Banner.png" width="200" height="75" />](https://https://www.nga.mil/MediaRoom/PressReleases/Pages/2014-06.aspx "Pathfinder")
+[<img src="http://humanfly.wpengine.com/wp-content/uploads/2013/03/NGA-Pathfinder-Banner.png" width="200" height="75" />](https://www.nga.mil/MediaRoom/PressReleases/Pages/2014-06.aspx "Pathfinder")
+
 [<img src="https://pbs.twimg.com/profile_images/999770941/Screen_shot_2010-06-16_at_6.15.43_PM_400x400.png" width="100" height="100" />](http://www.earthprotect.com/index.php/blogs/entry/2520-some-useful-disaster-preparedness-apps/ "Earth Protect")
 [<img src="https://pbs.twimg.com/profile_images/378800000640332640/7556786cbf0c5b572164f1cc78139d75_400x400.jpeg" width="100" height="100" />](http://geointworld.net/NewsDetails?Id=30043&Act=View&title=NGA-Publishes-Gamification-Software-to-GitHub/ "GeoIntWorld")
 [<img src="https://pbs.twimg.com/profile_images/729365899828989952/o0AuZCNW_400x400.jpg" width="100" height="100" />](http://recode.net/2014/07/29/at-white-house-natural-disaster-day-new-apps-to-help-recovery/ "re/code")
