@@ -51,7 +51,7 @@
 [<img src="http://m.c.lnkd.licdn.com/media/p/8/005/056/1b3/13ad30e.png" width="125" height="100" />](http://www.fiercegovernmentit.com/story/nga-releases-open-source-code-github/2014-04-07 "Fierce Government IT")
 [<img src="http://media.directionsmedia.net/directionsmag/channels/pressreleases/dm-LOGO-320_2.jpg" width="125" height="100" />](http://www.directionsmag.com/pressreleases/nga-joins-github-offers-code-to-help-disaster-response/394293 "Directions Magazine")
 [<img src="https://pbs.twimg.com/profile_images/659412932409757696/h664VMe1_400x400.png" width="100" height="100" />](http://www.worldbank.org/en/events/2014/08/06/landconference2015#4 "World Bank")
-[<img src="https://pbs.twimg.com/profile_images/459590514/twittericon_400x400.jpg" width="100" height="100" />](http://www.mobilemarketer.com/cms/news/social-networks/17027.html "Mobile Marketer")
+[<img src="http://www.vertebrae.com/wp-content/uploads/2018/03/Mobile-Marketer-Logo.jpg" width="100" height="100" />](http://www.mobilemarketer.com/cms/news/social-networks/17027.html "Mobile Marketer")
 [<img src="https://pbs.twimg.com/profile_images/478929675561873408/G6SiZUh__400x400.png" width="100" height="100" />](http://www.kmimediagroup.com/geospatial-intelligence-forum/424-articles-gif/q-a-letitia-a-long/5066-q-a-letitia-a-long "Geospatial Intelligence Forum")
 [<img src="https://www.aspirations.org/sites/all/themes/aspirations/logo.png" width="100" height="75" />](https://www.aspirations.org/blog/white-house-safety-datapalooza "Aspirations.org")
 [<img src="http://sesda3.com/wp-content/uploads/2009/03/eij.gif" width="75" height="100" />](http://eijournal.com/print/column/nga-responds-to-colorado-floods "Earth Imaging Journal")
