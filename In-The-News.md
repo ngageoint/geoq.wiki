@@ -84,6 +84,4 @@
 [<img src="https://web.fulcrumapp.com/assets/registration/logo-fulcrum@2x-9856970208a64086967f89280edd8c99.png" width="150" height="75" />](https://www.youtube.com/watch?v=-ea88Gqkqrg "Fulcrum App")
 [<img src="http://dacrosby.com/wp-content/uploads/stackoverflow.png" width="100" height="100" />](http://stackoverflow.com/search?q=ngageoint "Stackoverflow")
 [<img src="http://lucasjamespersonaltraining.com/wp-content/uploads/2015/04/newscentral-exsees-logo.png" width="175" height="75" />](http://newscentral.exsees.com/item/afa081ac845a269e4b0f745efd5f57f9-7566ce7a7eeaee6d870c8accb6663bb8 "NewsCentral")
-[<img src="https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQAaokPgiCT0CJqV3h8Mk_uS-tPqRlwur48HrXEgl-M2X03vgCQtg" width="125" height="100" />](http://eoe.aag.org/wp-content/uploads/2014/11/Wolpert_NGA.pdf "Eye On Earth")
-
 [<img src="https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTn_zXKnI2dRMEK3UCpq3QKPajXg_bsvkRR_6QhfTX6kSrQMo9K" width="100" height="100" />](https://github.com/ngageoint/geoq/wiki/GeoQ-Talking-Points "GitHub")
