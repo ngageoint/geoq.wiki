@@ -67,7 +67,7 @@
 [<img src="https://pbs.twimg.com/profile_images/540134684705824768/PA2MZzVq_400x400.jpeg" width="100" height="100" />](http://projects.datalook.io/search/?q=geoq "DataLook")
 [<img src="http://ctovision.com/wp-content/uploads/GCN.png" width="100" height="100" />](http://gcn.com/blogs/pulse/2014/10/nga-gamification.aspx "Government Computer News")
 [<img src="https://pbs.twimg.com/profile_images/525356670382133248/muq55HrN.png" width="100" height="100" />](https://www.data.gov/disasters/earthquakes/ "Data.Gov")
-[<img src="https://www.google.com/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&cad=rja&uact=8&ved=2ahUKEwjz2unhkNPaAhVK-6wKHfgXBtgQjRx6BAgAEAU&url=https%3A%2F%2Fwww.nga.mil%2FMediaRoom%2FPress%2520Kit&psig=AOvVaw10jtTy6BwRFpSTUGfo0cTW&ust=1524666850679950" width="100" height="100" />](https://www.nga.mil/MediaRoom/PressReleases/Pages/2014-06.aspx "Pathfinder")
+[<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/US-NationalGeospatialIntelligenceAgency-2008Seal.svg/1200px-US-NationalGeospatialIntelligenceAgency-2008Seal.svg.png" width="100" height="100" />](https://www.nga.mil/MediaRoom/PressReleases/Pages/2014-06.aspx "Pathfinder")
 
 [<img src="https://pbs.twimg.com/profile_images/999770941/Screen_shot_2010-06-16_at_6.15.43_PM_400x400.png" width="100" height="100" />](http://www.earthprotect.com/index.php/blogs/entry/2520-some-useful-disaster-preparedness-apps/ "Earth Protect")
 [<img src="https://pbs.twimg.com/profile_images/378800000640332640/7556786cbf0c5b572164f1cc78139d75_400x400.jpeg" width="100" height="100" />](http://geointworld.net/NewsDetails?Id=30043&Act=View&title=NGA-Publishes-Gamification-Software-to-GitHub/ "GeoIntWorld")
