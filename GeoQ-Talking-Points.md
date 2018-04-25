@@ -15,7 +15,8 @@ Open Engineering for Data, Applications, Interfaces, Measurement and more
 * [**GeoQ GitHub Map**](http://jrvis.com/red-dwarf/?user=ngageoint&repo=geoq)
 * [Briefed to POTUS](http://www.scoopnest.com/user/CBS12/603963890519691264) (not bad for no funding)
 * [GEOHuntsville Summit 2016](https://pbs.twimg.com/media/ChsouW7XIAAGvQ9.jpg:large)
-* [**2016 Hack-A-Thon**](http://www.waaytv.com/videos?autoStart=true&topVideoCatNo=default&clipId=12406349)
+* [**2016 Hack-A-Thon**](https://vimeo.com/243125900)
+* [**2017 Hack-A-Thon**](https://vimeo.com/178489467)
     * New Ideas
     * Prove and disprove ideas
     * Realtime collaboration with users, programmers and industry
